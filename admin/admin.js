@@ -3,8 +3,8 @@
 // ============================================
 
 // --- Default credentials ---
-const DEFAULT_USER = 'admin';
-const DEFAULT_PASS = 'habitare2026';
+const DEFAULT_USER = 'Pumuka';
+const DEFAULT_PASS = 'Pumuka14';
 
 // --- Storage keys ---
 const STORAGE_KEYS = {
