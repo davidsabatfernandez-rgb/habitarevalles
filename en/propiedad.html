@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Property | Habitare Vallès</title>
+    <meta name="description" content="Property details at Habitare Vallès">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../propiedad.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <span><i class="icon-phone"></i> +34 93 XXX XX XX</span>
+                <span><i class="icon-mail"></i> info@habitarevalles.com</span>
+            </div>
+            <div class="top-bar-right">
+                <span>Mon - Fri: 9:00 - 19:00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="../Logo Mama.png" alt="Habitare Vallès" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#propiedades" class="nav-link">Properties</a>
+                <a href="index.html#servicios" class="nav-link">Services</a>
+                <a href="index.html#contacto" class="nav-link">Contact</a>
+            </nav>
+            <a href="index.html#contacto" class="btn btn-primary header-cta">Free Consultation</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">EN <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="../propiedad.html" class="lang-option">Castellano</a>
+                    <a href="../ca/propiedad.html" class="lang-option">Català</a>
+                    <a href="propiedad.html" class="lang-option active">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-bar">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="breadcrumb-sep">/</span>
+                <a href="index.html#propiedades">Properties</a>
+                <span class="breadcrumb-sep">/</span>
+                <span id="breadcrumbTitle" class="breadcrumb-current">Loading...</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="media-tabs" id="mediaTabs">
+                <button class="media-tab active" data-media="fotos">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                    Photos
+                </button>
+                <button class="media-tab" data-media="videos">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5,3 19,12 5,21"/></svg>
+                    Videos
+                </button>
+                <button class="media-tab" data-media="tour360">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    360° Tour
+                </button>
+            </div>
+            <div class="media-panel active" id="panelFotos">
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Filled by JS -->
+                </div>
+            </div>
+            <div class="media-panel" id="panelVideos">
+                <div class="media-empty" id="videosContent">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="5,3 19,12 5,21"/></svg>
+                    <p>Videos not available for this property</p>
+                </div>
+            </div>
+            <div class="media-panel" id="panelTour360">
+                <div class="media-empty" id="tour360Content">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    <p>360° tour not available for this property</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev">&#8249;</button>
+        <button class="lightbox-next" id="lightboxNext">&#8250;</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+        <div class="lightbox-counter" id="lightboxCounter">1 / 5</div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="detail-layout">
+        <div class="container detail-grid">
+
+            <!-- Left Column: Property Info -->
+            <div class="detail-main">
+
+                <!-- Demand Indicator -->
+                <div class="demand-banner" id="demandBanner">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    <span id="demandText">High demand: 14 people have viewed this property this week</span>
+                </div>
+
+                <!-- Header -->
+                <div class="detail-header">
+                    <div class="detail-header-top">
+                        <span class="detail-badge" id="detailBadge">For Sale</span>
+                        <span class="detail-ref" id="detailRef">Ref: HV-001</span>
+                    </div>
+                    <h1 id="detailTitle">Loading...</h1>
+                    <p class="detail-location" id="detailLocation">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Loading...</span>
+                    </p>
+                    <div class="detail-price-row">
+                        <div class="detail-price-old" id="detailPriceOld"></div>
+                        <div class="detail-price" id="detailPrice">--</div>
+                        <div class="detail-price-m2" id="detailPriceM2"></div>
+                    </div>
+                </div>
+
+                <!-- Key Features -->
+                <div class="detail-features" id="detailFeatures">
+                    <div class="feature-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7v11a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7"/><path d="M21 7H3l2-4h14l2 4z"/><path d="M12 20V11"/></svg>
+                        <span class="feature-value" id="featRooms">-</span>
+                        <span class="feature-label">Bedrooms</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h16a1 1 0 0 1 1 1v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a1 1 0 0 1 1-1z"/><path d="M6 12V5a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2v7"/></svg>
+                        <span class="feature-value" id="featBaths">-</span>
+                        <span class="feature-label">Bathrooms</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/><path d="M12 3v18"/></svg>
+                        <span class="feature-value" id="featArea">-</span>
+                        <span class="feature-label">Floor area</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="6" width="20" height="16" rx="2"/><path d="M2 10h20"/><path d="M12 6v4"/></svg>
+                        <span class="feature-value" id="featFloor">-</span>
+                        <span class="feature-label">Floor</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                        <span class="feature-value" id="featType">-</span>
+                        <span class="feature-label">Property type</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m9 12 2 2 4-4"/></svg>
+                        <span class="feature-value" id="featStatus">-</span>
+                        <span class="feature-label">Condition</span>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="detail-section">
+                    <h2>Description</h2>
+                    <div class="detail-description" id="detailDescription">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+
+                <!-- Amenities -->
+                <div class="detail-section">
+                    <h2>Features and extras</h2>
+                    <div class="amenities-grid" id="amenitiesGrid">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+
+                <!-- Neighbourhood Score -->
+                <div class="detail-section">
+                    <h2>Neighbourhood score</h2>
+                    <p class="barrio-subtitle">Rating based on real data from the area</p>
+                    <div class="barrio-scores" id="barrioScores">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+
+                <!-- Neighborhood Info -->
+                <div class="detail-section">
+                    <h2>The neighbourhood</h2>
+                    <div class="neighborhood" id="neighborhoodInfo">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+
+                <!-- Energy Certificate -->
+                <div class="detail-section">
+                    <h2>Energy certificate</h2>
+                    <div class="energy-cert" id="energyCert">
+                        <div class="energy-scale">
+                            <div class="energy-bar energy-a">A</div>
+                            <div class="energy-bar energy-b">B</div>
+                            <div class="energy-bar energy-c">C</div>
+                            <div class="energy-bar energy-d">D</div>
+                            <div class="energy-bar energy-e active" id="energyActive">E</div>
+                            <div class="energy-bar energy-f">F</div>
+                            <div class="energy-bar energy-g">G</div>
+                        </div>
+                        <p class="energy-note">Consumption: <strong id="energyConsumption">In progress</strong></p>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="detail-section">
+                    <h2>Location</h2>
+                    <div class="detail-map" id="detailMap">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span id="mapLocation">Terrassa, Barcelona</span>
+                        <small>Approximate location of the area</small>
+                    </div>
+                </div>
+
+                <!-- We handle everything -->
+                <div class="detail-section">
+                    <h2>We take care of everything</h2>
+                    <div class="wehandle-grid">
+                        <div class="wehandle-item done">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <div>
+                                <strong>Updated land registry note</strong>
+                                <span>We verify the property is free of charges</span>
+                            </div>
+                        </div>
+                        <div class="wehandle-item done">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <div>
+                                <strong>Habitability certificate</strong>
+                                <span>Mandatory document verified and current</span>
+                            </div>
+                        </div>
+                        <div class="wehandle-item done">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <div>
+                                <strong>Energy certificate</strong>
+                                <span>Registered with the ICAEN of the Generalitat</span>
+                            </div>
+                        </div>
+                        <div class="wehandle-item done">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <div>
+                                <strong>Property tax and community fees up to date</strong>
+                                <span>We check there are no outstanding debts</span>
+                            </div>
+                        </div>
+                        <div class="wehandle-item done">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <div>
+                                <strong>Community minutes</strong>
+                                <span>We review approved or planned special assessments</span>
+                            </div>
+                        </div>
+                        <div class="wehandle-item done">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <div>
+                                <strong>Support through to completion</strong>
+                                <span>We guide you through the entire process, notary included</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Sidebar -->
+            <aside class="detail-sidebar">
+
+                <!-- Total Cost Card (sale) -->
+                <div class="sidebar-card sidebar-totalcost" id="sidebarTotalCost" style="display:none;">
+                    <h3>Total purchase cost</h3>
+                    <p class="sidebar-card-subtitle">No surprises. This is what you actually need.</p>
+                    <div class="totalcost-rows">
+                        <div class="mortgage-row"><span>Property price</span><strong id="tcPrice">--</strong></div>
+                        <div class="mortgage-row"><span>ITP (10%)</span><strong id="tcITP">--</strong></div>
+                        <div class="mortgage-row"><span>Notary</span><strong id="tcNotary">--</strong></div>
+                        <div class="mortgage-row"><span>Registry</span><strong id="tcRegistry">--</strong></div>
+                        <div class="mortgage-row"><span>Legal fees</span><strong id="tcGestoria">--</strong></div>
+                        <div class="mortgage-row"><span>Appraisal</span><strong id="tcTasacion">--</strong></div>
+                        <div class="mortgage-divider"></div>
+                        <div class="mortgage-row total"><span>Total investment</span><strong id="tcTotal">--</strong></div>
+                    </div>
+                    <p class="mortgage-disclaimer">* Estimated amounts based on typical costs in Catalonia for resale properties.</p>
+                </div>
+
+                <!-- Real Monthly Cost (rental) -->
+                <div class="sidebar-card sidebar-realcost" id="sidebarRealCost" style="display:none;">
+                    <h3>Real monthly cost</h3>
+                    <p class="sidebar-card-subtitle">What you'll actually pay per month, no surprises.</p>
+                    <div class="totalcost-rows">
+                        <div class="mortgage-row"><span>Rent</span><strong id="rcRent">--</strong></div>
+                        <div class="mortgage-row"><span>Community (est.)</span><strong id="rcCommunity">--</strong></div>
+                        <div class="mortgage-row"><span>Utilities (est.)</span><strong id="rcUtilities">--</strong></div>
+                        <div class="mortgage-row"><span>Home insurance (est.)</span><strong id="rcInsurance">--</strong></div>
+                        <div class="mortgage-divider"></div>
+                        <div class="mortgage-row total"><span>Estimated monthly total</span><strong id="rcTotal">--</strong></div>
+                    </div>
+                    <p class="mortgage-disclaimer">* Utilities estimated for a property of this type. Community fees and insurance are indicative.</p>
+                </div>
+
+                <!-- Investment Yield (sale) -->
+                <div class="sidebar-card sidebar-yield" id="sidebarYield" style="display:none;">
+                    <div class="yield-header">
+                        <h3>Investment yield</h3>
+                        <span class="yield-badge" id="yieldBadge">--</span>
+                    </div>
+                    <p class="sidebar-card-subtitle">If you rent out this property, this is the estimated yield</p>
+                    <div class="yield-rows">
+                        <div class="mortgage-row"><span>Estimated area rent</span><strong id="yieldRent">--</strong></div>
+                        <div class="mortgage-row"><span>Gross annual income</span><strong id="yieldAnnual">--</strong></div>
+                        <div class="mortgage-row"><span>Gross yield</span><strong id="yieldPercent" class="yield-highlight">--</strong></div>
+                    </div>
+                    <p class="mortgage-disclaimer">* Based on the average rental price in the area. Actual yield will depend on expenses and occupancy.</p>
+                </div>
+
+                <!-- Contact Card -->
+                <div class="sidebar-card sidebar-contact">
+                    <h3>Interested in this property?</h3>
+                    <p>Contact us and we'll show it to you with no commitment</p>
+                    <form class="sidebar-form" id="propertyContactForm">
+                        <input type="hidden" id="contactRef" value="">
+                        <div class="sidebar-field">
+                            <input type="text" id="contactName" required placeholder="Your name *">
+                        </div>
+                        <div class="sidebar-field">
+                            <input type="tel" id="contactPhone" required placeholder="Your phone *">
+                        </div>
+                        <div class="sidebar-field">
+                            <input type="email" id="contactEmail" required placeholder="Your email *">
+                        </div>
+                        <div class="sidebar-field">
+                            <textarea id="contactMessage" rows="3" placeholder="I'm interested in this property. Could we arrange a viewing?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Request a viewing</button>
+                        <a href="https://wa.me/34600000000" class="btn btn-whatsapp btn-full" target="_blank" rel="noopener">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            Contact via WhatsApp
+                        </a>
+                    </form>
+                </div>
+
+                <!-- Mortgage Estimator (for sale) -->
+                <div class="sidebar-card sidebar-mortgage" id="sidebarMortgage">
+                    <h3>Calculate your mortgage</h3>
+                    <div class="mortgage-mini">
+                        <div class="mortgage-row">
+                            <span>Price</span>
+                            <strong id="mortPrice">--</strong>
+                        </div>
+                        <div class="mortgage-row">
+                            <span>Down payment (20%)</span>
+                            <strong id="mortDown">--</strong>
+                        </div>
+                        <div class="mortgage-row">
+                            <span>Mortgage</span>
+                            <strong id="mortLoan">--</strong>
+                        </div>
+                        <div class="mortgage-divider"></div>
+                        <div class="mortgage-field">
+                            <label>Term</label>
+                            <select id="mortYears">
+                                <option value="20">20 years</option>
+                                <option value="25" selected>25 years</option>
+                                <option value="30">30 years</option>
+                            </select>
+                        </div>
+                        <div class="mortgage-field">
+                            <label>Interest rate (%)</label>
+                            <input type="number" id="mortRate" value="3.2" step="0.1" min="1" max="10">
+                        </div>
+                        <div class="mortgage-result">
+                            <span>Estimated monthly payment</span>
+                            <strong id="mortMonthly">--</strong>
+                        </div>
+                        <p class="mortgage-disclaimer">* Indicative calculation. Consult your bank for a real offer.</p>
+                    </div>
+                </div>
+
+                <!-- Rental Costs (for rental) -->
+                <div class="sidebar-card sidebar-rental-costs" id="sidebarRental" style="display:none;">
+                    <h3>Move-in costs</h3>
+                    <div class="rental-costs">
+                        <div class="mortgage-row">
+                            <span>Monthly rent</span>
+                            <strong id="rentalPrice">--</strong>
+                        </div>
+                        <div class="mortgage-row">
+                            <span>Deposit (2 months)</span>
+                            <strong id="rentalDeposit">--</strong>
+                        </div>
+                        <div class="mortgage-row">
+                            <span>Agency fees</span>
+                            <strong id="rentalFees">--</strong>
+                        </div>
+                        <div class="mortgage-divider"></div>
+                        <div class="mortgage-row total">
+                            <span>Estimated total move-in cost</span>
+                            <strong id="rentalTotal">--</strong>
+                        </div>
+                        <p class="mortgage-disclaimer">* Indicative amounts. Please enquire about specific conditions.</p>
+                    </div>
+                </div>
+
+                <!-- Share -->
+                <div class="sidebar-card sidebar-share">
+                    <h3>Share</h3>
+                    <div class="share-buttons">
+                        <button class="share-btn" id="shareCopy" title="Copy link">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                            Copy link
+                        </button>
+                        <button class="share-btn" id="shareWhatsapp" title="Share via WhatsApp">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                            WhatsApp
+                        </button>
+                        <button class="share-btn" id="shareEmail" title="Send by email">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            Email
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Similar Properties -->
+                <div class="sidebar-card">
+                    <h3>Similar properties</h3>
+                    <div class="similar-list" id="similarList">
+                        <!-- Filled by JS -->
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Back to listings -->
+    <div class="back-bar">
+        <div class="container">
+            <a href="index.html#propiedades" class="btn btn-outline">&larr; View all properties</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border:none; padding: 24px 0;">
+                <p>&copy; 2026 Habitare Vallès. All rights reserved.</p>
+                <p>API 12345 — Certified Real Estate Agent</p>
+                <p><a href="../admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Control panel</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contact via WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script src="../propiedad.js"></script>
+    <script>
+    document.addEventListener('click', (e) => {
+        const switcher = document.getElementById('langSwitcher');
+        if (switcher && !switcher.contains(e.target)) {
+            switcher.classList.remove('open');
+        }
+    });
+    </script>
+</body>
+</html>

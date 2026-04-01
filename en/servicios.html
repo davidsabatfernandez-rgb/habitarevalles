@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Habitare Vallès - Real Estate Agency in Vallès Occidental</title>
+    <meta name="description" content="Complete real estate services in Terrassa, Sabadell and Castellar del Vallès: sales, rentals, full property management, mortgage and legal advisory. Certified API agents with 20+ years of experience.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="tel:+3493XXXXXXX" class="top-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +34 93 XXX XX XX</a>
+                <a href="mailto:info@habitarevalles.com" class="top-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> info@habitarevalles.com</a>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-hours">Mon - Fri: 9:00 - 19:00 | Sat: 10:00 - 14:00</span>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><img src="../Logo Mama.png" alt="Habitare Vallès - Real Estate Services" class="logo-img"></a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#propiedades" class="nav-link">Properties</a>
+                <a href="index.html#vende" class="nav-link">Sell your Property</a>
+                <a href="index.html#proceso" class="nav-link">Your Journey</a>
+                <a href="servicios.html" class="nav-link active">Services</a>
+                <a href="home-staging.html" class="nav-link">Home Staging</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="index.html#contacto" class="nav-link">Contact</a>
+            </nav>
+            <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary header-cta">Free Consultation</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">EN <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="../servicios.html" class="lang-option">Castellano</a>
+                    <a href="../ca/servicios.html" class="lang-option">Català</a>
+                    <a href="servicios.html" class="lang-option active">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="svc-hero">
+        <div class="svc-hero-bg">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&h=600&fit=crop" alt="Modern property interior" style="width:100%;height:100%;object-fit:cover;">
+            <div class="svc-hero-overlay"></div>
+        </div>
+        <div class="container svc-hero-content">
+            <span class="section-badge" style="background:rgba(200,146,62,0.2);color:var(--amber-light);">Our Services</span>
+            <h1>Everything you need to buy, sell or rent</h1>
+            <p>Certified API agents with over 20 years of experience in Vallès Occidental. One team, all the services.</p>
+            <div class="svc-hero-links">
+                <a href="#compraventa" class="svc-hero-chip">Sales</a>
+                <a href="#alquiler" class="svc-hero-chip">Rentals</a>
+                <a href="#gestion" class="svc-hero-chip">Full Management</a>
+                <a href="#hipotecaria" class="svc-hero-chip">Mortgage Advisory</a>
+                <a href="#legal" class="svc-hero-chip">Legal Advisory</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Service Nav -->
+    <nav class="svc-floating-nav" id="svcFloatingNav">
+        <a href="#compraventa" class="svc-float-chip" data-section="compraventa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg><span>Sales</span></a>
+        <a href="#alquiler" class="svc-float-chip" data-section="alquiler"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span>Rentals</span></a>
+        <a href="#gestion" class="svc-float-chip" data-section="gestion"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Full Management</span></a>
+        <a href="#hipotecaria" class="svc-float-chip" data-section="hipotecaria"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg><span>Mortgage Advisory</span></a>
+        <a href="#legal" class="svc-float-chip" data-section="legal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg><span>Legal Advisory</span></a>
+    </nav>
+
+    <!-- TRUST BAR -->
+    <section class="svc-trust-bar">
+        <div class="container">
+            <div class="svc-trust-items">
+                <div class="svc-trust-item"><strong>20+</strong><span>Years of experience</span></div>
+                <div class="svc-trust-item"><strong>+500</strong><span>Families who have trusted us</span></div>
+                <div class="svc-trust-item"><strong>98%</strong><span>Satisfied clients</span></div>
+                <div class="svc-trust-item"><strong>API</strong><span>Certified agents</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SALES -->
+    <section class="section svc-detail" id="compraventa">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></div>
+                    <h2>Property sales</h2>
+                    <p class="svc-detail-intro">We accompany you throughout the entire buying or selling process. From the initial valuation to the notary signing, with full transparency and no surprises.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Real valuation based on market data</strong><p>We analyse real closed transactions in your area, not inflated estimates. We tell you the real price, not what you want to hear.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Professional HDR photography + 360° virtual tour</strong><p>High-quality images, floor plans and virtual tour. 92% of buyers make their decision based on photos.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Listed on Idealista, Fotocasa and Habitaclia</strong><p>Maximum visibility on the main portals, social media and our database of qualified buyers.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Complete management through to notary</strong><p>Negotiation, deposit contracts, bank coordination, legal processing and notary. You just sign.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary">I want to sell my property</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=700&fit=crop" alt="Key handover for a property"></div>
+                    <div class="svc-detail-stats-row"><div class="svc-stat-mini"><strong>45 days</strong><span>Average time to sell</span></div><div class="svc-stat-mini"><strong>98%</strong><span>Of valuation price achieved</span></div></div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg><div><p>"We sold our flat in Terrassa in just 38 days and above the price we expected. The professional photography and viewing screening made all the difference."</p><strong>Carlos and Marta R. — Terrassa</strong></div></div>
+        </div>
+    </section>
+
+    <!-- RENTALS -->
+    <section class="section svc-detail svc-detail-alt" id="alquiler">
+        <div class="container">
+            <div class="svc-detail-grid svc-detail-reverse">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+                    <h2>Property rentals</h2>
+                    <p class="svc-detail-intro">We find reliable tenants and manage the entire process. Our goal: for you to receive rent every month without worries.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Rigorous tenant screening</strong><p>We verify financial solvency, payslips, employment history and references. We only present candidates who pass all checks.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Contracts adapted to Catalan regulations</strong><p>We draft contracts updated with the Housing Law and current stressed area regulations in Catalonia.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Deposits, INCASOL and bonds included</strong><p>We handle deposit registration with INCASOL, utility setup paperwork and all administrative management.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Non-payment insurance available</strong><p>Protect your rental income with non-payment insurance from day one. If the tenant doesn't pay, the insurance covers up to 12 months of rent.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('alquilar')" class="btn btn-primary">I want to rent out my property</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&h=700&fit=crop" alt="Living room of rental property"></div>
+                    <div class="svc-detail-stats-row"><div class="svc-stat-mini"><strong>5 days</strong><span>To find a tenant</span></div><div class="svc-stat-mini"><strong>0%</strong><span>Non-payments in 3 years</span></div></div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg><div><p>"I was afraid to rent out my flat due to past experiences. In 5 days they found a tenant with a permanent salary, a protected contract and non-payment insurance. I've been collecting rent for 2 years without any issues."</p><strong>Joan M. — Landlord in Sabadell</strong></div></div>
+        </div>
+    </section>
+
+    <!-- FULL MANAGEMENT -->
+    <section class="section svc-detail" id="gestion">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                    <h2>Full property management</h2>
+                    <p class="svc-detail-intro">Do you have a rented property and don't want to worry about anything? We handle everything: collections, incidents, insurance and maintenance. You just receive the rent.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Punctual rent collection</strong><p>We manage monthly collections and transfer the rent to you on time. If there's a delay, we handle it.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>24h incident and maintenance response</strong><p>Breakdowns, emergencies and repairs handled by our trusted network of professionals. Without you having to get involved.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Insurance included in management</strong><p>Home insurance, liability cover and non-payment insurance option. All managed and automatically renewed.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Detailed monthly report</strong><p>Every month you receive a clear report with income, expenses, incidents and property status. Full transparency.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('gestion')" class="btn btn-primary">I want my property managed</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=700&fit=crop" alt="Professional property management"></div>
+                    <div class="svc-detail-stats-row"><div class="svc-stat-mini"><strong>+50</strong><span>Properties under management</span></div><div class="svc-stat-mini"><strong>24h</strong><span>Incident response time</span></div></div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg><div><p>"I have 3 rental properties and it used to be chaos. Since Habitare manages them, I just receive the transfer and the report each month. Zero calls, zero problems."</p><strong>Pere S. — Landlord in Castellar del Vallès</strong></div></div>
+        </div>
+    </section>
+
+    <!-- MORTGAGE ADVISORY -->
+    <section class="section svc-detail svc-detail-alt" id="hipotecaria">
+        <div class="container">
+            <div class="svc-detail-grid svc-detail-reverse">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+                    <h2>Mortgage advisory</h2>
+                    <p class="svc-detail-intro">Don't sign the first mortgage you're offered. We compare offers from multiple lenders and negotiate the best terms for you. Free when you buy through us.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Comparison across multiple lenders</strong><p>We work with banks, cooperatives and brokers. We present you the 3 best real offers for your profile.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Direct negotiation with the bank</strong><p>We know the local branch managers. We negotiate spreads, add-ons and conditions you wouldn't get on your own.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Pre-approval feasibility study</strong><p>Before you start looking, we tell you exactly how much you can afford. No false hopes or last-minute surprises.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Support through to signing</strong><p>We review the ESIS, the clauses and accompany you to the notary signing. We make sure you understand everything you sign.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('hipotecaria')" class="btn btn-primary">Request mortgage study</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=700&fit=crop" alt="Professional mortgage advisory"></div>
+                    <div class="svc-detail-stats-row"><div class="svc-stat-mini"><strong>-200&#8364;</strong><span>Average monthly payment saving</span></div><div class="svc-stat-mini"><strong>95%</strong><span>Mortgages approved</span></div></div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg><div><p>"The mortgage advisory saved me 200 euros per month compared to what my bank was offering. Over 30 years that's more than 70,000 euros. Incredible."</p><strong>Anna L. — First-time buyer, Terrassa</strong></div></div>
+        </div>
+    </section>
+
+    <!-- LEGAL ADVISORY -->
+    <section class="section svc-detail" id="legal">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+                    <h2>Real estate legal advisory</h2>
+                    <p class="svc-detail-intro">All the documentation and legal procedures you need to operate with complete legal certainty. No fine print, no surprises.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Contract drafting and review</strong><p>Sales, rental, deposit and purchase option contracts. Reviewed line by line to protect your interests.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Habitability certificate and energy certificate</strong><p>We manage the two mandatory documents for selling or renting in Catalonia. Without them, you can't operate.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Land registry note and charge verification</strong><p>We check the legal status of the property: mortgages, seizures, easements and registry charges before you sign anything.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Notary and registry coordination</strong><p>We prepare all documentation, coordinate the appointment and accompany you at the signing. Stress-free.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('legal')" class="btn btn-primary">Request legal advisory</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=700&fit=crop" alt="Real estate legal documentation"></div>
+                    <div class="svc-detail-stats-row"><div class="svc-stat-mini"><strong>20+ years</strong><span>Of legal experience</span></div><div class="svc-stat-mini"><strong>0</strong><span>Issues with our contracts</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUARANTEES -->
+    <section class="section svc-guarantees">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Why choose us</span>
+                <h2>Guarantees that other agencies don't offer</h2>
+            </div>
+            <div class="svc-guarantees-grid">
+                <div class="svc-guarantee-card"><div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div><h3>Certified API agents</h3><p>Registered Real Estate Agents with liability insurance. Everything in order, always.</p></div>
+                <div class="svc-guarantee-card"><div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="9" y1="15" x2="15" y2="15"/></svg></div><h3>Clear fees from day 1</h3><p>We tell you exactly what we charge before we start. No hidden commissions, no fine print clauses.</p></div>
+                <div class="svc-guarantee-card"><div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div><h3>We advise you honestly</h3><p>If a property has problems, we tell you. If the price isn't fair, we tell you. Your interests come before our commission.</p></div>
+                <div class="svc-guarantee-card"><div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg></div><h3>No lock-in or forced exclusivity</h3><p>If you're not happy, you can leave. We work to earn your trust every day, not to tie you in with a contract.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="svc-cta-final">
+        <div class="container" style="text-align:center;">
+            <h2>Don't know where to start?</h2>
+            <p>Tell us your situation and we'll guide you with no commitment. First consultation free.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary btn-lg">Free consultation</a>
+                <a href="tel:+3493XXXXXXX" class="btn btn-lg" style="background:transparent;border:2px solid var(--white);color:var(--white);">Call now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo"><img src="../Logo Mama.png" alt="Habitare Vallès" class="logo-img logo-img-footer"></a>
+                    <p>Trusted real estate agency in Vallès Occidental. Sales, rentals, property management, mortgage advisory and Home Staging.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg></a>
+                        <a href="#" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="#compraventa">Sales</a>
+                    <a href="#alquiler">Rentals</a>
+                    <a href="#gestion">Full management</a>
+                    <a href="#hipotecaria">Mortgage advisory</a>
+                    <a href="#legal">Legal advisory</a>
+                    <a href="home-staging.html">Home Staging</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Areas</h4>
+                    <a href="index.html">Terrassa</a><a href="index.html">Sabadell</a><a href="index.html">Castellar del Vallès</a><a href="index.html">Rubí</a><a href="index.html">Sant Cugat del Vallès</a><a href="index.html">Cerdanyola del Vallès</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="blog.html">Blog</a>
+                    <a href="index.html#proceso">Buying process</a>
+                    <a href="#">Legal notice</a>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">Cookie policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Habitare Vallès. All rights reserved.</p>
+                <p>Certified Real Estate Agent &middot; API No. XXXXX</p>
+                <p><a href="../admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Control panel</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contact via WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <script src="../script.js"></script>
+    <script src="../modals.js"></script>
+    <script>
+    document.addEventListener('click', (e) => {
+        const switcher = document.getElementById('langSwitcher');
+        if (switcher && !switcher.contains(e.target)) {
+            switcher.classList.remove('open');
+        }
+    });
+    </script>
+</body>
+</html>

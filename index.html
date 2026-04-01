@@ -1,0 +1,1538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habitare Vallès | Inmobiliaria en Terrassa, Sabadell y Castellar del Vallès</title>
+    <meta name="description" content="Inmobiliaria de confianza en el Vallès Occidental. Te ayudamos a comprar, vender o alquilar tu piso en Terrassa, Sabadell, Castellar del Vallès y alrededores. Asesoría hipotecaria, gestión de alquileres y Home Staging profesional.">
+    <meta name="keywords" content="pisos Terrassa, alquiler Sabadell, comprar piso Castellar del Vallès, inmobiliaria Vallès Occidental, gestión alquileres, home staging, asesoría hipotecaria">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="tel:+3493XXXXXXX" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +34 93 XXX XX XX
+                </a>
+                <a href="mailto:info@habitarevalles.com" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    info@habitarevalles.com
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-hours">Lun - Vie: 9:00 - 19:00 | Sab: 10:00 - 14:00</span>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <img src="Logo Mama.png" alt="Habitare Vallès - Servicios Inmobiliarios" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#propiedades" class="nav-link">Propiedades</a>
+                <a href="vende-tu-piso.html" class="nav-link">Vende tu Piso</a>
+                <a href="#proceso" class="nav-link">Tu Camino</a>
+                <a href="servicios.html" class="nav-link">Servicios</a>
+                <a href="home-staging.html" class="nav-link">Home Staging</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+            <a href="javascript:void(0)" class="btn btn-primary header-cta" onclick="openServiceModal('vender')">Consulta Gratuita</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">ES <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="index.html" class="lang-option active">Castellano</a>
+                    <a href="ca/index.html" class="lang-option">Català</a>
+                    <a href="en/index.html" class="lang-option">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HERO - Video + Buscador
+         ============================================ -->
+    <section class="hero" id="inicio">
+        <div class="hero-video-wrap">
+            <video class="hero-video" autoplay muted loop playsinline id="heroVideo">
+                <source src="Video Landing HD MAMA.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">Terrassa &middot; Sabadell &middot; Castellar del Vallès &middot; Vallès Occidental</span>
+            <h1>Tu piso en el Vallès, <span class="text-accent">sin sorpresas</span></h1>
+            <p class="hero-subtitle">¿Buscas piso, quieres vender el tuyo o necesitas quien te lo gestione? Somos tu inmobiliaria de confianza en el Vallès Occidental.<br><strong>Honorarios claros, trato humano y cero letra pequeña.</strong></p>
+
+            <!-- Buscador DUAL -->
+            <div class="hero-search">
+                <div class="search-tabs">
+                    <button class="search-tab active" data-tab="comprar">Comprar</button>
+                    <button class="search-tab" data-tab="alquilar">Alquilar</button>
+                    <button class="search-tab search-tab-sell" data-tab="vender">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                        Quiero Vender mi Piso
+                    </button>
+                </div>
+                <form class="search-form">
+                    <div class="search-field">
+                        <label>Ubicación</label>
+                        <select>
+                            <option value="">Todas las zonas</option>
+                            <option>Terrassa</option>
+                            <option>Sabadell</option>
+                            <option>Castellar del Vallès</option>
+                            <option>Rubí</option>
+                            <option>Sant Cugat del Vallès</option>
+                            <option>Cerdanyola del Vallès</option>
+                            <option>Barberà del Vallès</option>
+                            <option>Ripollet</option>
+                            <option>Sentmenat</option>
+                            <option>Sant Llorenç Savall</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label>Tipo</label>
+                        <select>
+                            <option value="">Todos</option>
+                            <option>Piso</option>
+                            <option>Apartamento</option>
+                            <option>Ático</option>
+                            <option>Dúplex</option>
+                            <option>Casa / Chalet</option>
+                            <option>Local comercial</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label>Precio máximo</label>
+                        <select>
+                            <option value="">Sin límite</option>
+                            <option>100.000 &euro;</option>
+                            <option>150.000 &euro;</option>
+                            <option>200.000 &euro;</option>
+                            <option>250.000 &euro;</option>
+                            <option>300.000 &euro;</option>
+                            <option>400.000 &euro;</option>
+                        </select>
+                    </div>
+                    <div class="search-field">
+                        <label>Habitaciones</label>
+                        <select>
+                            <option value="">Cualquiera</option>
+                            <option>1+</option>
+                            <option>2+</option>
+                            <option>3+</option>
+                            <option>4+</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                        Buscar
+                    </button>
+                </form>
+
+                <!-- Panel VENDER -->
+                <div class="search-sell-panel" id="sellPanel">
+                    <div class="sell-panel-content">
+                        <div class="sell-panel-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                        </div>
+                        <div class="sell-panel-text">
+                            <h3>¿Quieres vender tu piso?</h3>
+                            <p>Te decimos cuánto vale <strong>gratis y sin compromiso</strong>. Valoración profesional basada en datos reales de tu zona, no en estimaciones de portal.</p>
+                            <div class="sell-panel-stats">
+                                <div><strong>15 días</strong><span>Tiempo medio de venta</span></div>
+                                <div><strong>+5%</strong><span>Sobre precio medio de zona</span></div>
+                                <div><strong>0 &euro;</strong><span>Coste de la valoración</span></div>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-lg" onclick="openServiceModal('vender')">Valoración gratuita</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust micro-signals -->
+            <div class="hero-trust">
+                <div class="hero-trust-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <span>Colegiados API</span>
+                </div>
+                <div class="hero-trust-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    <span>+500 familias atendidas</span>
+                </div>
+                <div class="hero-trust-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    <span>4.8/5 en Google</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TRUST BAR - Estadisticas
+         ============================================ -->
+    <section class="stats-bar">
+        <div class="container stats-inner">
+            <div class="stat">
+                <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">Familias que han confiado en nosotros</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="20">0</span><span class="stat-suffix"> años</span>
+                <span class="stat-label">En el Vallès Occidental</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="98">0</span><span class="stat-suffix">%</span>
+                <span class="stat-label">Clientes satisfechos</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">Inmuebles en gestión activa</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PROPIEDADES DESTACADAS
+         ============================================ -->
+    <section class="section properties" id="propiedades">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Pisos en Venta y Alquiler</span>
+                <h2>Tu próximo hogar te está esperando</h2>
+                <p>Pisos seleccionados en Terrassa, Sabadell, Castellar del Vallès y alrededores. Todos verificados, sin sorpresas.</p>
+            </div>
+
+            <div class="property-filters">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="venta">En Venta</button>
+                <button class="filter-btn" data-filter="alquiler">En Alquiler</button>
+                <button class="filter-btn filter-btn-map" id="openMapBtn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+                    Ver en mapa
+                </button>
+            </div>
+
+            <div class="property-grid">
+                <article class="property-card" data-type="venta">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&h=400&fit=crop&q=80" alt="Piso reformado cerca de la Rambla" class="property-img" loading="lazy">
+                        <span class="property-badge badge-sale">En Venta</span>
+                        <button class="property-fav" aria-label="Guardar">&#9825;</button>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">185.000 &euro;</div>
+                        <h3 class="property-title">Piso reformado cerca de la Rambla</h3>
+                        <p class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Terrassa Centro
+                        </p>
+                        <div class="property-features">
+                            <span><strong>3</strong> hab.</span>
+                            <span><strong>1</strong> baño</span>
+                            <span><strong>75</strong> m&sup2;</span>
+                            <span>Ascensor</span>
+                        </div>
+                        <div class="property-footer">
+                            <span class="property-ref">Ref: HV-001</span>
+                            <a href="propiedad.html?ref=HV-001" class="btn btn-outline btn-sm">Ver detalle</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-type="alquiler">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&h=400&fit=crop&q=80" alt="Piso luminoso junto al Parc Catalunya" class="property-img" loading="lazy">
+                        <span class="property-badge badge-rent">Alquiler</span>
+                        <button class="property-fav" aria-label="Guardar">&#9825;</button>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">950 &euro;<span class="price-period">/mes</span></div>
+                        <h3 class="property-title">Piso luminoso junto al Parc Catalunya</h3>
+                        <p class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Sabadell
+                        </p>
+                        <div class="property-features">
+                            <span><strong>2</strong> hab.</span>
+                            <span><strong>1</strong> baño</span>
+                            <span><strong>65</strong> m&sup2;</span>
+                            <span>Balcón</span>
+                        </div>
+                        <div class="property-footer">
+                            <span class="property-ref">Ref: HV-002</span>
+                            <a href="propiedad.html?ref=HV-002" class="btn btn-outline btn-sm">Ver detalle</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-type="venta">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&h=400&fit=crop&q=80" alt="Piso con jardín comunitario" class="property-img" loading="lazy">
+                        <span class="property-badge badge-sale">En Venta</span>
+                        <button class="property-fav" aria-label="Guardar">&#9825;</button>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">155.000 &euro;</div>
+                        <h3 class="property-title">Piso con jardín comunitario</h3>
+                        <p class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Castellar del Vallès
+                        </p>
+                        <div class="property-features">
+                            <span><strong>3</strong> hab.</span>
+                            <span><strong>2</strong> baños</span>
+                            <span><strong>88</strong> m&sup2;</span>
+                            <span>Parking</span>
+                        </div>
+                        <div class="property-footer">
+                            <span class="property-ref">Ref: HV-003</span>
+                            <a href="propiedad.html?ref=HV-003" class="btn btn-outline btn-sm">Ver detalle</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-type="alquiler">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=600&h=400&fit=crop&q=80" alt="Ático con vistas a Montserrat" class="property-img" loading="lazy">
+                        <span class="property-badge badge-rent">Alquiler</span>
+                        <button class="property-fav" aria-label="Guardar">&#9825;</button>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">1.100 &euro;<span class="price-period">/mes</span></div>
+                        <h3 class="property-title">Ático con vistas a Montserrat</h3>
+                        <p class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Sant Cugat del Vallès
+                        </p>
+                        <div class="property-features">
+                            <span><strong>2</strong> hab.</span>
+                            <span><strong>1</strong> baño</span>
+                            <span><strong>70</strong> m&sup2;</span>
+                            <span>Terraza</span>
+                        </div>
+                        <div class="property-footer">
+                            <span class="property-ref">Ref: HV-004</span>
+                            <a href="propiedad.html?ref=HV-004" class="btn btn-outline btn-sm">Ver detalle</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-type="venta">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&h=400&fit=crop&q=80" alt="Piso con terraza y parking" class="property-img" loading="lazy">
+                        <span class="property-badge badge-sale">En Venta</span>
+                        <button class="property-fav" aria-label="Guardar">&#9825;</button>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">210.000 &euro;</div>
+                        <h3 class="property-title">Piso con terraza y parking</h3>
+                        <p class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Rubí
+                        </p>
+                        <div class="property-features">
+                            <span><strong>4</strong> hab.</span>
+                            <span><strong>2</strong> baños</span>
+                            <span><strong>95</strong> m&sup2;</span>
+                            <span>Terraza</span>
+                        </div>
+                        <div class="property-footer">
+                            <span class="property-ref">Ref: HV-005</span>
+                            <a href="propiedad.html?ref=HV-005" class="btn btn-outline btn-sm">Ver detalle</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="property-card" data-type="alquiler">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop&q=80" alt="Estudio moderno recién reformado" class="property-img" loading="lazy">
+                        <span class="property-badge badge-rent">Alquiler</span>
+                        <button class="property-fav" aria-label="Guardar">&#9825;</button>
+                    </div>
+                    <div class="property-info">
+                        <div class="property-price">800 &euro;<span class="price-period">/mes</span></div>
+                        <h3 class="property-title">Estudio moderno recién reformado</h3>
+                        <p class="property-location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            Barberà del Vallès
+                        </p>
+                        <div class="property-features">
+                            <span><strong>1</strong> hab.</span>
+                            <span><strong>1</strong> baño</span>
+                            <span><strong>45</strong> m&sup2;</span>
+                            <span>Amueblado</span>
+                        </div>
+                        <div class="property-footer">
+                            <span class="property-ref">Ref: HV-006</span>
+                            <a href="propiedad.html?ref=HV-006" class="btn btn-outline btn-sm">Ver detalle</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="section-cta">
+                <a href="#" class="btn btn-primary btn-lg">Ver todas las propiedades</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TU CAMINO - Proceso visual
+         ============================================ -->
+    <section class="section journey" id="proceso">
+        <div class="container">
+            <div class="section-header">
+                <h2>Te acompañamos en <span class="text-accent">cada paso</span></h2>
+            </div>
+
+            <div class="journey-wrapper">
+                <div class="journey-toggle">
+                    <button class="journey-toggle-btn active" data-journey="compra">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                        Comprar
+                    </button>
+                    <button class="journey-toggle-btn" data-journey="venta">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20m5-17H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        Vender
+                    </button>
+                    <button class="journey-toggle-btn" data-journey="alquiler">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                        Alquilar
+                    </button>
+                </div>
+<!-- NUEVO DISEÑO VISUAL -->
+
+                <!-- COMPRA -->
+                <div class="journey-timeline active" id="journey-compra">
+                    <div class="jv-track">
+                        <div class="jv-card"><div class="jv-num">1</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h4>Nos cuentas qué buscas</h4><p>Reunión gratuita. Necesidades, presupuesto y zona.</p><span class="jv-time">30 min</span></div>
+                        <div class="jv-card"><div class="jv-num">2</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div><h4>Asesoría hipotecaria</h4><p>Negociamos con bancos las mejores condiciones.</p><span class="jv-time">1-2 sem</span></div>
+                        <div class="jv-card"><div class="jv-num">3</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><h4>Búsqueda activa</h4><p>Filtramos y descartamos. Solo pisos que encajan.</p><span class="jv-time">Variable</span></div>
+                        <div class="jv-card"><div class="jv-num">4</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></div><h4>Visitas y valoración</h4><p>Te acompañamos. Detectamos problemas ocultos.</p><span class="jv-time">Flexible</span></div>
+                        <div class="jv-card"><div class="jv-num">5</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div><h4>Negociación y arras</h4><p>Mejor precio, contrato seguro, todo claro.</p><span class="jv-time">1-2 sem</span></div>
+                        <div class="jv-card"><div class="jv-num">6</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><path d="M9 15l2 2 4-4"/></svg></div><h4>Hipoteca y notaría</h4><p>Documentos revisados. Sin sorpresas.</p><span class="jv-time">2-4 sem</span></div>
+                        <div class="jv-card jv-card-final"><div class="jv-num jv-num-final"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg></div><div class="jv-icon jv-icon-final"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></div><h4>Bienvenido a casa</h4><p>Las llaves son tuyas.</p></div>
+                    </div>
+                    <div style="text-align:center;margin-top:28px;">
+                        <a href="#propiedades" class="btn btn-primary">Ver propiedades en venta</a>
+                    </div>
+                </div>
+                <!-- VENTA -->
+                <div class="journey-timeline" id="journey-venta">
+                    <div class="jv-track">
+                        <div class="jv-card"><div class="jv-num">1</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h4>Tu situación</h4><p>Reunión gratuita. Sin compromiso.</p><span class="jv-time">30 min</span></div>
+                        <div class="jv-card"><div class="jv-num">2</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div><h4>Valoración real</h4><p>Precio honesto basado en datos de mercado.</p><span class="jv-time">2-3 días</span></div>
+                        <div class="jv-card"><div class="jv-num">3</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div><h4>Home Staging + fotos</h4><p>Preparamos tu piso para enamorar.</p><span class="jv-time">3-5 días</span></div>
+                        <div class="jv-card"><div class="jv-num">4</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><h4>Compradores activos</h4><p>Portales, redes y nuestra base.</p><span class="jv-time">Inmediato</span></div>
+                        <div class="jv-card"><div class="jv-num">5</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></div><h4>Visitas filtradas</h4><p>Solo compradores serios y verificados.</p><span class="jv-time">Flexible</span></div>
+                        <div class="jv-card"><div class="jv-num">6</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div><h4>Negociación y arras</h4><p>Mejor oferta con garantías legales.</p><span class="jv-time">1-2 sem</span></div>
+                        <div class="jv-card jv-card-final"><div class="jv-num jv-num-final"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20,6 9,17 4,12"/></svg></div><div class="jv-icon jv-icon-final"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20m5-17H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h4>¡Vendido!</h4><p>Mision cumplida.</p></div>
+                    </div>
+                    <div style="text-align:center;margin-top:28px;">
+                        <a href="#vende" class="btn btn-primary">Vende tu piso</a>
+                    </div>
+                </div>
+                <!-- ALQUILER -->
+                <div class="journey-timeline" id="journey-alquiler">
+                    <div class="jv-track">
+                        <div class="jv-card"><div class="jv-num">1</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h4>¿Qué necesitas?</h4><p>Zona, presupuesto, mascotas, fecha.</p><span class="jv-time">Gratuito</span></div>
+                        <div class="jv-card"><div class="jv-num">2</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><h4>Pisos verificados</h4><p>Solo pisos reales. Sin fantasmas.</p><span class="jv-time">Días</span></div>
+                        <div class="jv-card"><div class="jv-num">3</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></div><h4>Visitas contigo</h4><p>Puntos fuertes, débiles e instalaciones.</p><span class="jv-time">A tu ritmo</span></div>
+                        <div class="jv-card"><div class="jv-num">4</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div><h4>Contrato justo</h4><p>Sin cláusulas abusivas.</p><span class="jv-time">2-5 días</span></div>
+                        <div class="jv-card"><div class="jv-num">5</div><div class="jv-icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h4>Fianza y seguros</h4><p>INCASOL, seguro hogar y suministros.</p><span class="jv-time">1-2 días</span></div>
+                        <div class="jv-card jv-card-final"><div class="jv-num jv-num-final"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg></div><div class="jv-icon jv-icon-final"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></div><h4>Bienvenido a casa</h4><p>Llaves + inventario fotográfico.</p></div>
+                    </div>
+                    <div style="text-align:center;margin-top:28px;">
+                        <a href="#propiedades" class="btn btn-primary">Ver propiedades en alquiler</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SERVICIOS - Grid con hipotecaria
+         ============================================ -->
+    <section class="section services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <p>Somos mucho más que una inmobiliaria: asesoramiento, financiación, gestión y diseño.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                    </div>
+                    <h3>Asesoría Hipotecaria</h3>
+                    <p>Comparamos ofertas de múltiples entidades y negociamos las mejores condiciones por ti.</p>
+                    <a href="#" class="service-link" id="openCalcModal" onclick="event.preventDefault(); document.getElementById('calcModal').classList.add('active');">Calculadora hipotecaria &rarr;</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    </div>
+                    <h3>Compraventa</h3>
+                    <p>Valoración, fotografía profesional, publicación en portales y gestión completa hasta notaría.</p>
+                    <a href="servicios.html#compraventa" class="service-link">Saber más &rarr;</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <h3>Alquiler</h3>
+                    <p>Inquilinos solventes, contratos, fianzas y gestión de depósito INCASOL incluida.</p>
+                    <a href="servicios.html#alquiler" class="service-link">Saber más &rarr;</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Gestión Integral</h3>
+                    <p>Cobros, seguros, incidencias y mantenimiento. Tú solo recibes la renta cada mes.</p>
+                    <a href="servicios.html#gestion" class="service-link">Saber más &rarr;</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </div>
+                    <h3>Asesoría Legal</h3>
+                    <p>Contratos, cedulas, certificados energéticos y toda la documentación necesaria.</p>
+                    <a href="servicios.html#legal" class="service-link">Saber más &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         VENDE CON NOSOTROS
+         ============================================ -->
+    <section class="section sell-section" id="vende">
+        <div class="container">
+            <!-- Header centrado -->
+            <div class="section-header">
+                <span class="section-badge">Para Propietarios</span>
+                <h2>Vende tu piso con quien <span class="text-accent">trabaja para ti</span></h2>
+                <p>No todas las inmobiliarias son iguales. Compara y decide con datos.</p>
+            </div>
+
+            <!-- KPIs destacados -->
+            <div class="sell-kpis">
+                <div class="sell-kpi">
+                    <span class="sell-kpi-number">45</span>
+                    <span class="sell-kpi-unit">días</span>
+                    <span class="sell-kpi-label">Tiempo medio de venta</span>
+                </div>
+                <div class="sell-kpi">
+                    <span class="sell-kpi-number">98</span>
+                    <span class="sell-kpi-unit">%</span>
+                    <span class="sell-kpi-label">Del precio de valoración obtenido</span>
+                </div>
+                <div class="sell-kpi">
+                    <span class="sell-kpi-number">0</span>
+                    <span class="sell-kpi-unit">&euro;</span>
+                    <span class="sell-kpi-label">Coste si no vendemos tu piso</span>
+                </div>
+            </div>
+
+            <!-- Comparativa -->
+            <div class="sell-comparison">
+                <div class="sell-col sell-col-others">
+                    <div class="sell-col-header">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+                        <h4>Otras inmobiliarias</h4>
+                    </div>
+                    <ul>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Fotos con el móvil, sin preparación
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Publican el anuncio y esperan
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Valoración inflada para captar, luego bajan
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Visitas de curiosos sin filtrar
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            Honorarios poco claros o con letra pequeña
+                        </li>
+                    </ul>
+                </div>
+                <div class="sell-col sell-col-us">
+                    <div class="sell-col-header">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        <h4>Habitare Vallès</h4>
+                    </div>
+                    <ul>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+                            Home Staging + fotografía profesional HDR
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+                            Búsqueda activa de compradores cualificados
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+                            Valoración real basada en datos de mercado
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+                            Solo visitas de compradores verificados
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+                            Honorarios claros desde el día 1
+                        </li>
+                    </ul>
+                    <div class="sell-col-badge">Recomendado</div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="sell-cta">
+                <a href="#" class="btn btn-primary btn-lg" onclick="openServiceModal('vender')">Pedir valoración gratuita</a>
+                <a href="vende-tu-piso.html" class="btn btn-outline btn-lg">Cómo trabajamos</a>
+                <p class="sell-cta-note">Sin compromiso. Te respondemos en menos de 24h.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         RESULTADOS REALES - Pisos vendidos
+         ============================================ -->
+    <section class="section sold-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Resultados Reales</span>
+                <h2>Pisos que ya tienen nuevo dueño</h2>
+                <p>No te lo contamos, te lo demostramos. Estos son resultados reales de propietarios que confiaron en nosotros.</p>
+            </div>
+
+            <div class="sold-grid">
+                <div class="sold-card">
+                    <div class="sold-image">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&h=250&fit=crop&q=80" alt="Piso vendido en Terrassa" loading="lazy">
+                        <span class="sold-badge">VENDIDO</span>
+                    </div>
+                    <div class="sold-info">
+                        <h4>Piso 3 hab. en Terrassa Centro</h4>
+                        <div class="sold-details">
+                            <div class="sold-detail">
+                                <span>Precio venta</span>
+                                <strong>192.000 &euro;</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>Tiempo en mercado</span>
+                                <strong>12 días</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>vs. precio zona</span>
+                                <strong class="sold-positive">+4.2%</strong>
+                            </div>
+                        </div>
+                        <p class="sold-note">"Gracias al Home Staging y la estrategia de visitas, se vendió por encima del precio medio de la zona."</p>
+                    </div>
+                </div>
+
+                <div class="sold-card">
+                    <div class="sold-image">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=400&h=250&fit=crop&q=80" alt="Dúplex vendido en Castellar" loading="lazy">
+                        <span class="sold-badge">VENDIDO</span>
+                    </div>
+                    <div class="sold-info">
+                        <h4>Dúplex 4 hab. en Castellar del Vallès</h4>
+                        <div class="sold-details">
+                            <div class="sold-detail">
+                                <span>Precio venta</span>
+                                <strong>265.000 &euro;</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>Tiempo en mercado</span>
+                                <strong>18 días</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>vs. precio zona</span>
+                                <strong class="sold-positive">+6.1%</strong>
+                            </div>
+                        </div>
+                        <p class="sold-note">"El propietario llevaba 4 meses con otra agencia sin resultados. Con nosotros, vendido en 18 días."</p>
+                    </div>
+                </div>
+
+                <div class="sold-card">
+                    <div class="sold-image">
+                        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=400&h=250&fit=crop&q=80" alt="Piso vendido en Sabadell" loading="lazy">
+                        <span class="sold-badge">VENDIDO</span>
+                    </div>
+                    <div class="sold-info">
+                        <h4>Piso 2 hab. en Sabadell Nord</h4>
+                        <div class="sold-details">
+                            <div class="sold-detail">
+                                <span>Precio venta</span>
+                                <strong>148.000 &euro;</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>Tiempo en mercado</span>
+                                <strong>9 días</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>vs. precio zona</span>
+                                <strong class="sold-positive">+3.8%</strong>
+                            </div>
+                        </div>
+                        <p class="sold-note">"3 ofertas en la primera semana. El Home Staging marcó la diferencia frente a pisos similares de la zona."</p>
+                    </div>
+                </div>
+
+                <div class="sold-card">
+                    <div class="sold-image">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=400&h=250&fit=crop&q=80" alt="Piso alquilado en Rubí" loading="lazy">
+                        <span class="sold-badge">ALQUILADO</span>
+                    </div>
+                    <div class="sold-info">
+                        <h4>Piso 3 hab. en Rubí</h4>
+                        <div class="sold-details">
+                            <div class="sold-detail">
+                                <span>Renta mensual</span>
+                                <strong>1.050 &euro;/mes</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>Tiempo en mercado</span>
+                                <strong>5 días</strong>
+                            </div>
+                            <div class="sold-detail">
+                                <span>Candidatos filtrados</span>
+                                <strong>23 de 87</strong>
+                            </div>
+                        </div>
+                        <p class="sold-note">"Inquilino solvente en 5 días, con contrato protegido y seguro de impago incluido."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-cta">
+                <a href="#" class="btn btn-primary btn-lg" onclick="openServiceModal('vender')">Quiero vender mi piso así</a>
+                <p class="section-cta-note">Valoración gratuita y sin compromiso. Te decimos el precio real, no el que quieres oír.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculadora Hipotecaria Modal -->
+    <div class="calc-modal-overlay" id="calcModal" onclick="if(event.target===this) this.classList.remove('active');">
+        <div class="calc-modal-content">
+            <button class="calc-modal-close" onclick="document.getElementById('calcModal').classList.remove('active');">&times;</button>
+            <div class="calculator-grid">
+                <div class="calculator-info">
+                    <span class="section-badge">Herramienta Gratuita</span>
+                    <h2>¿Cuánto puedo pagar de hipoteca?</h2>
+                    <p>Antes de buscar piso, necesitas saber cuánto puedes gastar. Esta calculadora te da una estimación rápida. Para un estudio real y personalizado, <a href="#contacto" onclick="document.getElementById('calcModal').classList.remove('active');">pídenos una asesoría gratuita</a>.</p>
+                    <div class="calculator-disclaimer">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                        <span>Cálculo orientativo. Las condiciones reales dependen de tu perfil financiero y la entidad bancaria.</span>
+                    </div>
+                </div>
+                <div class="calculator-card">
+                    <div class="calc-field">
+                        <label>Precio del piso</label>
+                        <div class="calc-input-wrap">
+                            <input type="range" id="calcPrice" min="50000" max="500000" step="5000" value="200000">
+                            <output id="calcPriceVal">200.000 &euro;</output>
+                        </div>
+                    </div>
+                    <div class="calc-field">
+                        <label>Ahorros disponibles (entrada)</label>
+                        <div class="calc-input-wrap">
+                            <input type="range" id="calcSavings" min="0" max="200000" step="1000" value="40000">
+                            <output id="calcSavingsVal">40.000 &euro;</output>
+                        </div>
+                    </div>
+                    <div class="calc-field">
+                        <label>Plazo (años)</label>
+                        <div class="calc-input-wrap">
+                            <input type="range" id="calcYears" min="10" max="35" step="1" value="25">
+                            <output id="calcYearsVal">25 años</output>
+                        </div>
+                    </div>
+                    <div class="calc-field">
+                        <label>Tipo de interés (%)</label>
+                        <div class="calc-input-wrap">
+                            <input type="range" id="calcRate" min="1" max="6" step="0.1" value="3">
+                            <output id="calcRateVal">3.0%</output>
+                        </div>
+                    </div>
+                    <div class="calc-results">
+                        <div class="calc-result-main">
+                            <span class="calc-result-label">Cuota mensual estimada</span>
+                            <span class="calc-result-value" id="calcMonthly">759 &euro;/mes</span>
+                        </div>
+                        <div class="calc-result-details">
+                            <div>
+                                <span>Importe hipoteca</span>
+                                <strong id="calcMortgage">160.000 &euro;</strong>
+                            </div>
+                            <div>
+                                <span>Gastos estimados (~12%)</span>
+                                <strong id="calcTaxes">24.000 &euro;</strong>
+                            </div>
+                            <div>
+                                <span>Total necesario</span>
+                                <strong id="calcTotal">64.000 &euro;</strong>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary btn-full" onclick="document.getElementById('calcModal').classList.remove('active');">Quiero un estudio personalizado</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         TESTIMONIOS
+         ============================================ -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Opiniones Reales</span>
+                <h2>Lo que dicen quienes ya confiaron en nosotros</h2>
+                <p>No nos creas a nosotros. Créeles a ellos.</p>
+            </div>
+
+            <!-- Google Reviews Badge -->
+            <div class="google-reviews-badge">
+                <div class="google-logo">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                    <span>Google Reviews</span>
+                </div>
+                <div class="google-rating">
+                    <div class="google-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <span><strong>4.8</strong> / 5 &middot; 230+ opiniones</span>
+                </div>
+            </div>
+
+            <div class="testimonials-slider-wrapper">
+                <button class="testimonials-arrow testimonials-prev" id="testimPrev">&#8249;</button>
+                <div class="testimonials-slider" id="testimSlider">
+                    <div class="testimonials-track" id="testimTrack">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"Llevaba 4 meses buscando piso en Terrassa por mi cuenta sin éxito. En 2 semanas me encontraron justo lo que buscaba. La asesoría hipotecaria me ahorró 200€ al mes."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">AL</div>
+                                <div><strong>Anna L.</strong><span>Compradora - Terrassa</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"Llevan gestionando mis 3 pisos en Sabadell desde hace 8 años. No tengo que preocuparme de nada. Cada mes recibo mi informe y la renta. Servicio impecable."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">JM</div>
+                                <div><strong>Joan M.</strong><span>Propietario - Sabadell</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"Con Habitare todo fue transparente desde el minuto uno: precios claros, contrato justo, cero sorpresas. Por fin un alquiler digno."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">MR</div>
+                                <div><strong>Marc y Rosa</strong><span>Inquilinos - Castellar del Vallès</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"Vendimos nuestro piso en Sant Cugat en solo 18 días y por encima del precio que esperábamos. El home staging hizo magia. Muy profesionales."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">PS</div>
+                                <div><strong>Pere S.</strong><span>Vendedor - Sant Cugat</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"Nos ayudaron con toda la parte legal y fiscal de la compra. Sin ellos habríamos pagado 3.000€ más en impuestos por no saber calcular bien el ITP."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">LG</div>
+                                <div><strong>Laura G.</strong><span>Compradora - Rubí</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                            <p>"Muy atentos y cercanos. Me encontraron un alquiler en Sabadell que se ajustaba perfecto a mi presupuesto. El proceso fue rápido y sin agobios."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">DT</div>
+                                <div><strong>David T.</strong><span>Inquilino - Sabadell</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"Tenía un piso vacío que no conseguía alquilar. Ellos se encargaron de todo: fotos, publicación, selección de inquilino. En 10 días ya tenía contrato firmado."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">MC</div>
+                                <div><strong>Marta C.</strong><span>Propietaria - Terrassa</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"La reforma virtual que hicieron de mi piso fue brutal. Los compradores veían el potencial real del espacio. Vendido en 3 semanas."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">RF</div>
+                                <div><strong>Raquel F.</strong><span>Vendedora - Barberà del Vallès</span></div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p>"Después de malas experiencias con otras inmobiliarias, Habitare fue un soplo de aire fresco. Honestidad, rapidez y siempre disponibles. 100% recomendados."</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">CP</div>
+                                <div><strong>Carlos P.</strong><span>Comprador - Cerdanyola</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="testimonials-arrow testimonials-next" id="testimNext">&#8250;</button>
+            </div>
+            <div class="testimonials-dots" id="testimDots"></div>
+        </div>
+    </section>
+
+    <!-- TRANSPARENCIA eliminada -->
+    <section class="section transparency" style="display:none">
+        <div class="container">
+            <div class="transparency-grid">
+                <div class="transparency-content">
+                    <span class="section-badge">Nuestro Compromiso</span>
+                    <h2>Transparencia total. Sin letra pequeña.</h2>
+                    <p>En un sector donde la desconfianza es la norma, nosotros apostamos por lo contrario. Esto es lo que nos diferencia:</p>
+                    <div class="transparency-items">
+                        <div class="transparency-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Honorarios claros desde el primer día</strong>
+                                <p>Te decimos exactamente lo que cobramos y por que. Sin comisiones ocultas ni cláusulas enrevesadas.</p>
+                            </div>
+                        </div>
+                        <div class="transparency-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Te aconsejamos aunque eso signifique perder la venta</strong>
+                                <p>Si un piso tiene problemas, te lo decimos. Si el precio no es justo, te lo decimos. Tu interés está por encima de nuestra comisión.</p>
+                            </div>
+                        </div>
+                        <div class="transparency-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Colegiados API con 20+ años de ejercicio</strong>
+                                <p>Agentes de la Propiedad Inmobiliaria registrados. Seguro de responsabilidad civil. Todo en regla, siempre.</p>
+                            </div>
+                        </div>
+                        <div class="transparency-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Informes mensuales para propietarios</strong>
+                                <p>Si gestionamos tu inmueble, cada mes recibes un informe detallado de ingresos, gastos e incidencias. Cero sorpresas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="transparency-visual">
+                    <div class="transparency-card">
+                        <div class="transparency-card-header">Ejemplo de transparencia</div>
+                        <div class="transparency-card-body">
+                            <h4>Costes de compra de un piso de 200.000&euro;</h4>
+                            <div class="transparency-breakdown">
+                                <div class="breakdown-row">
+                                    <span>Precio del piso</span>
+                                    <strong>200.000 &euro;</strong>
+                                </div>
+                                <div class="breakdown-row">
+                                    <span>ITP (10% en Cataluña)</span>
+                                    <strong>20.000 &euro;</strong>
+                                </div>
+                                <div class="breakdown-row">
+                                    <span>Notaría</span>
+                                    <strong>~800 &euro;</strong>
+                                </div>
+                                <div class="breakdown-row">
+                                    <span>Registro</span>
+                                    <strong>~400 &euro;</strong>
+                                </div>
+                                <div class="breakdown-row">
+                                    <span>Gestoría</span>
+                                    <strong>~400 &euro;</strong>
+                                </div>
+                                <div class="breakdown-row">
+                                    <span>Tasación</span>
+                                    <strong>~350 &euro;</strong>
+                                </div>
+                                <div class="breakdown-row breakdown-total">
+                                    <span>Coste total real</span>
+                                    <strong>~221.950 &euro;</strong>
+                                </div>
+                            </div>
+                            <p class="breakdown-note">Esto es lo que nadie te cuenta. Nosotros sí.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER eliminado -->
+
+    <!-- ============================================
+         CONTACTO
+         ============================================ -->
+    <section class="section contact" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Contacto</span>
+                <h2>Hablemos de tu proyecto</h2>
+                <p>Consulta gratuita y sin compromiso. Respondemos en menos de 2 horas en horario laboral.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nombre completo *</label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Tu teléfono">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="Tu email">
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">¿Qué necesitas?</label>
+                        <select id="interest" name="interest">
+                            <option value="">Selecciona una opción</option>
+                            <option value="comprar">Quiero comprar un piso</option>
+                            <option value="vender">Quiero vender mi piso</option>
+                            <option value="alquilar">Busco piso de alquiler</option>
+                            <option value="gestionar">Gestión de mi inmueble</option>
+                            <option value="hipoteca">Asesoría hipotecaria</option>
+                            <option value="staging">Home Staging</option>
+                            <option value="valorar">Valoración gratuita</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">Enviar consulta</button>
+                    <p class="form-disclaimer">Al enviar aceptas nuestra política de privacidad. No compartimos tus datos con terceros.</p>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>Visítanos</h3>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <div>
+                                <strong>Dirección</strong>
+                                <p>Calle Ejemplo 123, Local 2<br>08221 Terrassa, Barcelona</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <div>
+                                <strong>Teléfono</strong>
+                                <p>+34 93 XXX XX XX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@habitarevalles.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+                            <div>
+                                <strong>Horario</strong>
+                                <p>Lunes a Viernes: 9:00 - 19:00<br>Sábados: 10:00 - 14:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Mapa de ubicación</span>
+                        <small>Integrar Google Maps aquí</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="Logo Mama.png" alt="Habitare Vallès" class="logo-img logo-img-footer">
+                    </a>
+                    <p>Inmobiliaria de confianza en el Vallès Occidental. Venta, alquiler, gestión patrimonial, asesoría hipotecaria y Home Staging.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <a href="servicios.html#compraventa">Comprar piso</a>
+                    <a href="servicios.html#compraventa">Vender piso</a>
+                    <a href="servicios.html#alquiler">Alquilar piso</a>
+                    <a href="servicios.html#gestion">Gestión de inmuebles</a>
+                    <a href="#">Asesoría hipotecaria</a>
+                    <a href="home-staging.html">Home Staging</a>
+                    <a href="#contacto">Valoración gratuita</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Zonas</h4>
+                    <a href="#">Terrassa</a>
+                    <a href="#">Sabadell</a>
+                    <a href="#">Castellar del Vallès</a>
+                    <a href="#">Rubí</a>
+                    <a href="#">Sant Cugat del Vallès</a>
+                    <a href="#">Cerdanyola del Vallès</a>
+                    <a href="#">Sentmenat</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Recursos</h4>
+                    <a href="blog.html">Blog</a>
+                    <a href="#proceso">Proceso de compra</a>
+                    <a href="#">Calculadora hipotecaria</a>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Política de privacidad</a>
+                    <a href="#">Política de cookies</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Habitare Vallès. Todos los derechos reservados.</p>
+                <p>Agente de la Propiedad Inmobiliaria Colegiado &middot; API n. XXXXX</p>
+                <p><a href="admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Panel de control</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contactar por WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">&uarr;</button>
+
+    <!-- Map Modal -->
+    <div class="map-modal" id="mapModal">
+        <div class="map-modal-inner">
+            <div class="map-modal-sidebar">
+                <div class="map-modal-header">
+                    <h3>Buscar en el mapa</h3>
+                    <button class="map-modal-close" id="closeMapBtn">&times;</button>
+                </div>
+                <div class="map-modal-filters">
+                    <div class="map-filter-group">
+                        <label>Tipo</label>
+                        <select id="mapFilterType">
+                            <option value="todos">Todos</option>
+                            <option value="venta">En Venta</option>
+                            <option value="alquiler">En Alquiler</option>
+                        </select>
+                    </div>
+                    <div class="map-filter-group">
+                        <label>Precio máximo</label>
+                        <select id="mapFilterPrice">
+                            <option value="0">Sin límite</option>
+                            <option value="100000">100.000 &euro;</option>
+                            <option value="150000">150.000 &euro;</option>
+                            <option value="200000">200.000 &euro;</option>
+                            <option value="250000">250.000 &euro;</option>
+                            <option value="300000">300.000 &euro;</option>
+                            <option value="1000">1.000 &euro;/mes</option>
+                        </select>
+                    </div>
+                    <div class="map-filter-group">
+                        <label>Habitaciones</label>
+                        <select id="mapFilterBeds">
+                            <option value="0">Cualquiera</option>
+                            <option value="1">1+</option>
+                            <option value="2">2+</option>
+                            <option value="3">3+</option>
+                            <option value="4">4+</option>
+                        </select>
+                    </div>
+                    <div class="map-filter-group">
+                        <label>Zona</label>
+                        <select id="mapFilterZone">
+                            <option value="todos">Todas las zonas</option>
+                            <option value="Terrassa">Terrassa</option>
+                            <option value="Sabadell">Sabadell</option>
+                            <option value="Castellar del Vallès">Castellar del Vallès</option>
+                            <option value="Sant Cugat del Vallès">Sant Cugat</option>
+                            <option value="Rubí">Rubí</option>
+                            <option value="Barberà del Vallès">Barberà del Vallès</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="map-modal-results" id="mapResults">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+            <div class="map-modal-map">
+                <div id="propertyMap"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+    <script>
+    // ---- Property Map Modal ----
+    (function() {
+        const mapEl = document.getElementById('propertyMap');
+        const modal = document.getElementById('mapModal');
+        const openBtn = document.getElementById('openMapBtn');
+        const closeBtn = document.getElementById('closeMapBtn');
+        if (!mapEl || !modal || typeof L === 'undefined') return;
+
+        let map = null;
+        let markers = [];
+
+        const properties = [
+            { lat: 41.5631, lng: 2.0041, title: 'Atico reformado con vistas', price: '245.000 €', priceNum: 245000, type: 'venta', location: 'Terrassa', beds: 3, m2: 92, ref: 'HV-001' },
+            { lat: 41.5463, lng: 2.1099, title: 'Piso luminoso junto al Parc Catalunya', price: '950 €/mes', priceNum: 950, type: 'alquiler', location: 'Sabadell', beds: 2, m2: 65, ref: 'HV-002' },
+            { lat: 41.6131, lng: 2.0830, title: 'Piso centrico con parking', price: '175.000 €', priceNum: 175000, type: 'venta', location: 'Castellar del Vallès', beds: 3, m2: 80, ref: 'HV-003' },
+            { lat: 41.4732, lng: 2.0860, title: 'Piso con jardín comunitario', price: '155.000 €', priceNum: 155000, type: 'venta', location: 'Sant Cugat del Vallès', beds: 2, m2: 70, ref: 'HV-004' },
+            { lat: 41.4928, lng: 2.0329, title: 'Piso con terraza y parking', price: '210.000 €', priceNum: 210000, type: 'venta', location: 'Rubí', beds: 3, m2: 85, ref: 'HV-005' },
+            { lat: 41.5290, lng: 2.1720, title: 'Estudio moderno recién reformado', price: '650 €/mes', priceNum: 650, type: 'alquiler', location: 'Barberà del Vallès', beds: 1, m2: 40, ref: 'HV-006' },
+            { lat: 41.5740, lng: 2.0220, title: 'Piso familiar con 4 habitaciones', price: '280.000 €', priceNum: 280000, type: 'venta', location: 'Terrassa', beds: 4, m2: 105, ref: 'HV-007' },
+            { lat: 41.5550, lng: 2.0950, title: 'Piso exterior con balcon', price: '850 €/mes', priceNum: 850, type: 'alquiler', location: 'Sabadell', beds: 2, m2: 60, ref: 'HV-008' }
+        ];
+
+        const markerIcon = L.divIcon({
+            className: 'map-marker',
+            html: '<div class="map-marker-pin"></div>',
+            iconSize: [30, 40],
+            iconAnchor: [15, 40],
+            popupAnchor: [0, -42]
+        });
+
+        const markerIconRent = L.divIcon({
+            className: 'map-marker',
+            html: '<div class="map-marker-pin map-marker-rent"></div>',
+            iconSize: [30, 40],
+            iconAnchor: [15, 40],
+            popupAnchor: [0, -42]
+        });
+
+        function getFiltered() {
+            const typeF = document.getElementById('mapFilterType').value;
+            const priceF = parseInt(document.getElementById('mapFilterPrice').value);
+            const bedsF = parseInt(document.getElementById('mapFilterBeds').value);
+            const zoneF = document.getElementById('mapFilterZone').value;
+
+            return properties.filter(p => {
+                if (typeF !== 'todos' && p.type !== typeF) return false;
+                if (priceF > 0 && p.priceNum > priceF) return false;
+                if (bedsF > 0 && p.beds < bedsF) return false;
+                if (zoneF !== 'todos' && p.location !== zoneF) return false;
+                return true;
+            });
+        }
+
+        function renderMarkers() {
+            markers.forEach(m => map.removeLayer(m));
+            markers = [];
+            const filtered = getFiltered();
+            const resultsEl = document.getElementById('mapResults');
+            let html = '<div class="map-results-count">' + filtered.length + ' propiedad' + (filtered.length !== 1 ? 'es' : '') + '</div>';
+
+            filtered.forEach(p => {
+                const typeLabel = p.type === 'venta' ? 'En Venta' : 'En Alquiler';
+                const badgeClass = p.type === 'venta' ? 'popup-badge-sale' : 'popup-badge-rent';
+                const icon = p.type === 'alquiler' ? markerIconRent : markerIcon;
+
+                const popup = '<div class="map-popup"><span class="map-popup-badge ' + badgeClass + '">' + typeLabel + '</span><strong class="map-popup-price">' + p.price + '</strong><span class="map-popup-title">' + p.title + '</span><span class="map-popup-location">' + p.location + '</span><span class="map-popup-features">' + p.beds + ' hab. · ' + p.m2 + ' m²</span><a href="propiedad.html?ref=' + p.ref + '" class="map-popup-link">Ver detalle →</a></div>';
+
+                const marker = L.marker([p.lat, p.lng], { icon: icon }).addTo(map).bindPopup(popup);
+                markers.push(marker);
+
+                html += '<div class="map-result-card" data-lat="' + p.lat + '" data-lng="' + p.lng + '"><div class="map-result-badge ' + badgeClass + '">' + typeLabel + '</div><div class="map-result-price">' + p.price + '</div><div class="map-result-title">' + p.title + '</div><div class="map-result-meta">' + p.location + ' · ' + p.beds + ' hab. · ' + p.m2 + ' m²</div></div>';
+            });
+
+            if (filtered.length === 0) {
+                html += '<div class="map-results-empty">No hay propiedades con estos filtros.</div>';
+            }
+
+            resultsEl.innerHTML = html;
+
+            // Click on result card to fly to marker
+            resultsEl.querySelectorAll('.map-result-card').forEach((card, i) => {
+                card.addEventListener('click', () => {
+                    const lat = parseFloat(card.dataset.lat);
+                    const lng = parseFloat(card.dataset.lng);
+                    map.flyTo([lat, lng], 15);
+                    markers[i].openPopup();
+                });
+            });
+
+            if (filtered.length > 0) {
+                const group = L.featureGroup(markers);
+                map.fitBounds(group.getBounds().pad(0.1));
+            }
+        }
+
+        function openModal() {
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            if (!map) {
+                map = L.map('propertyMap', { center: [41.5463, 2.0100], zoom: 12 });
+                L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+                    attribution: '© OpenStreetMap © CARTO',
+                    maxZoom: 19
+                }).addTo(map);
+            }
+            setTimeout(() => { map.invalidateSize(); renderMarkers(); }, 100);
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        openBtn.addEventListener('click', openModal);
+        closeBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+        ['mapFilterType','mapFilterPrice','mapFilterBeds','mapFilterZone'].forEach(id => {
+            document.getElementById(id).addEventListener('change', renderMarkers);
+        });
+    })();
+    </script>
+
+    <!-- MODAL: Cómo trabajamos -->
+    <div class="hww-modal" id="howWeWorkModal">
+        <div class="hww-overlay" onclick="document.getElementById('howWeWorkModal').classList.remove('active');document.body.style.overflow='';"></div>
+        <div class="hww-content">
+            <button class="hww-close" onclick="document.getElementById('howWeWorkModal').classList.remove('active');document.body.style.overflow='';">&times;</button>
+            <div class="hww-header">
+                <span class="hww-badge">Nuestro método</span>
+                <h2>Cómo vendemos tu piso</h2>
+                <p>Un proceso transparente, profesional y pensado para maximizar el valor de tu propiedad.</p>
+            </div>
+            <div class="hww-steps">
+                <div class="hww-step">
+                    <div class="hww-step-num">1</div>
+                    <div class="hww-step-body">
+                        <h3>Valoración profesional</h3>
+                        <p>Analizamos el mercado real de tu zona con datos actualizados. Te damos un precio honesto, no inflado para captar.</p>
+                        <span class="hww-step-time">Día 1</span>
+                    </div>
+                </div>
+                <div class="hww-step">
+                    <div class="hww-step-num">2</div>
+                    <div class="hww-step-body">
+                        <h3>Home Staging + fotografía HDR</h3>
+                        <p>Preparamos tu piso para que enamore desde la primera foto. Sesión profesional con fotografía de alta calidad.</p>
+                        <span class="hww-step-time">Día 2-3</span>
+                    </div>
+                </div>
+                <div class="hww-step">
+                    <div class="hww-step-num">3</div>
+                    <div class="hww-step-body">
+                        <h3>Plan de marketing personalizado</h3>
+                        <p>Publicamos en los principales portales, redes sociales y nuestra base de datos de compradores cualificados.</p>
+                        <span class="hww-step-time">Día 4-5</span>
+                    </div>
+                </div>
+                <div class="hww-step">
+                    <div class="hww-step-num">4</div>
+                    <div class="hww-step-body">
+                        <h3>Visitas solo con compradores verificados</h3>
+                        <p>Filtramos cada solicitud. Solo organizamos visitas con personas realmente interesadas y con capacidad financiera.</p>
+                        <span class="hww-step-time">Semana 1-3</span>
+                    </div>
+                </div>
+                <div class="hww-step">
+                    <div class="hww-step-num">5</div>
+                    <div class="hww-step-body">
+                        <h3>Negociación experta</h3>
+                        <p>Defendemos tus intereses en cada oferta. Negociamos para conseguir el mejor precio y las mejores condiciones.</p>
+                        <span class="hww-step-time">Semana 3-5</span>
+                    </div>
+                </div>
+                <div class="hww-step">
+                    <div class="hww-step-num">6</div>
+                    <div class="hww-step-body">
+                        <h3>Gestión legal y notaría</h3>
+                        <p>Nos encargamos de toda la documentación: contrato de arras, escrituras, coordinación con notaría y registro.</p>
+                        <span class="hww-step-time">Semana 5-6</span>
+                    </div>
+                </div>
+                <div class="hww-step hww-step-final">
+                    <div class="hww-step-num hww-step-num-final">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+                    </div>
+                    <div class="hww-step-body">
+                        <h3>¡Vendido!</h3>
+                        <p>Entrega de llaves y cobro garantizado. Tu piso vendido al mejor precio, sin sorpresas ni costes ocultos.</p>
+                        <span class="hww-step-time">~45 días</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hww-guarantee">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <p><strong>Garantía Habitare:</strong> Si no vendemos tu piso, no pagas nada. Sin permanencia, sin letra pequeña.</p>
+            </div>
+            <div class="hww-cta">
+                <a href="#" class="btn btn-primary btn-lg" onclick="document.getElementById('howWeWorkModal').classList.remove('active');openServiceModal('vender');">Pedir valoración gratuita</a>
+            </div>
+        </div>
+    </div>
+    <script>
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            const m = document.getElementById('howWeWorkModal');
+            if (m.classList.contains('active')) { m.classList.remove('active'); document.body.style.overflow = ''; }
+            const v = document.getElementById('valoracionModal');
+            if (v.classList.contains('active')) { v.classList.remove('active'); document.body.style.overflow = ''; }
+        }
+    });
+    </script>
+
+    <!-- MODAL: Valoración gratuita -->
+    <div class="val-modal" id="valoracionModal">
+        <div class="val-overlay" onclick="document.getElementById('valoracionModal').classList.remove('active');document.body.style.overflow='';"></div>
+        <div class="val-content">
+            <button class="val-close" onclick="document.getElementById('valoracionModal').classList.remove('active');document.body.style.overflow='';">&times;</button>
+
+            <!-- Step 1: Form -->
+            <div class="val-step active" id="valStep1">
+                <div class="val-header">
+                    <div class="val-icon-circle">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    </div>
+                    <h2>Gracias por confiar en nosotros</h2>
+                    <p>Queremos darte lo mejor. Cuéntanos un poco sobre tu propiedad y te contactaremos con una valoración personalizada.</p>
+                </div>
+                <form id="valoracionForm" class="val-form">
+                    <div class="val-form-row">
+                        <div class="val-field">
+                            <label for="valNombre">Tu nombre *</label>
+                            <input type="text" id="valNombre" placeholder="Ej: María García" required>
+                        </div>
+                        <div class="val-field">
+                            <label for="valTelefono">Teléfono *</label>
+                            <input type="tel" id="valTelefono" placeholder="Ej: 612 345 678" required>
+                        </div>
+                    </div>
+                    <div class="val-field">
+                        <label for="valDireccion">Dirección o zona del piso *</label>
+                        <input type="text" id="valDireccion" placeholder="Ej: Calle Mayor 12, Terrassa" required>
+                    </div>
+                    <div class="val-form-row">
+                        <div class="val-field">
+                            <label for="valTipo">Tipo de propiedad</label>
+                            <select id="valTipo">
+                                <option value="piso">Piso</option>
+                                <option value="casa">Casa / Chalet</option>
+                                <option value="atico">Ático</option>
+                                <option value="local">Local comercial</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="val-field">
+                            <label for="valMetros">Metros aproximados</label>
+                            <input type="number" id="valMetros" placeholder="Ej: 80">
+                        </div>
+                    </div>
+                    <div class="val-field">
+                        <label for="valMomento">¿Cuándo te gustaría vender?</label>
+                        <select id="valMomento">
+                            <option value="urgente">Lo antes posible</option>
+                            <option value="3meses">En los próximos 3 meses</option>
+                            <option value="6meses">En los próximos 6 meses</option>
+                            <option value="explorando" selected>Estoy explorando opciones</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg val-submit">Solicitar valoración gratuita</button>
+                    <p class="val-note">Sin compromiso · Te respondemos en menos de 24h</p>
+                </form>
+            </div>
+
+            <!-- Step 2: Thanks -->
+            <div class="val-step" id="valStep2">
+                <div class="val-thanks">
+                    <div class="val-check-circle">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20,6 9,17 4,12"/></svg>
+                    </div>
+                    <h2>Gracias por hacernos parte de este proceso tan importante</h2>
+                    <p>Hemos recibido tu solicitud. Un agente especializado en tu zona se pondrá en contacto contigo para ofrecerte una valoración personalizada y sin compromiso.</p>
+                    <div class="val-thanks-info">
+                        <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg> Te llamamos en menos de 24h</div>
+                        <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.11 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Llamada personalizada, no un robot</div>
+                        <div><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> Tus datos están seguros con nosotros</div>
+                    </div>
+                    <button class="btn btn-primary btn-lg" onclick="document.getElementById('valoracionModal').classList.remove('active');document.body.style.overflow='';document.getElementById('valStep1').classList.add('active');document.getElementById('valStep2').classList.remove('active');document.getElementById('valoracionForm').reset();">Volver a la web</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+    document.getElementById('valoracionForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        document.getElementById('valStep1').classList.remove('active');
+        document.getElementById('valStep2').classList.add('active');
+    });
+    function openValoracion(e) {
+        if (e) e.preventDefault();
+        document.getElementById('valoracionModal').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+    </script>
+    <script src="modals.js"></script>
+</body>
+</html>

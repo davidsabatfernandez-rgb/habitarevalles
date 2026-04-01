@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Habitare Vallès - Guies i Recursos Immobiliaris</title>
+    <meta name="description" content="Articles i guies sobre compra, venda i lloguer de pisos al Vallès Occidental. Informació clara i sense tecnicismes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="tel:+3493XXXXXXX" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +34 93 XXX XX XX
+                </a>
+                <a href="mailto:info@habitarevalles.com" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    info@habitarevalles.com
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-hours">Dll - Div: 9:00 - 19:00 | Dis: 10:00 - 14:00</span>
+                <a href="../blog.html" style="color:rgba(255,255,255,0.7);font-size:.75rem;text-decoration:none;margin-right:8px;">ES</a>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="../Logo Mama.png" alt="Habitare Vallès - Serveis Immobiliaris" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Inici</a>
+                <a href="index.html#propiedades" class="nav-link">Propietats</a>
+                <a href="index.html#vende" class="nav-link">Ven el teu Pis</a>
+                <a href="index.html#proceso" class="nav-link">El teu Camí</a>
+                <a href="servicios.html" class="nav-link">Serveis</a>
+                <a href="home-staging.html" class="nav-link">Home Staging</a>
+                <a href="index.html#contacto" class="nav-link">Contacte</a>
+            </nav>
+            <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary header-cta">Consulta Gratuïta</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">CA <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="../blog.html" class="lang-option">Castellano</a>
+                    <a href="blog.html" class="lang-option active">Català</a>
+                    <a href="../en/blog.html" class="lang-option">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Obrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Blog Content -->
+    <section class="section blog" id="blog" style="padding-top: 80px;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Respostes al que realment et preocupa</h2>
+                <p>Articles escrits per professionals del sector, sense tecnicismes innecessaris. Informació clara perquè prenguis les millors decisions.</p>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card blog-card-featured">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop" alt="Comprar pis a Terrassa" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Compra</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Quant costa realment comprar un pis a Terrassa el 2026: totes les despeses que ningú t'explica</h3>
+                        <p>ITP, notaria, gestoria, registre... Les despeses ocultes de comprar un pis a Catalunya poden superar el 12% del preu. T'ho desglossem euro a euro.</p>
+                        <a href="#" class="blog-link">Llegir article complet &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="Estafes lloguer" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Lloguer</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Com detectar estafes de lloguer a Idealista i Fotocasa</h3>
+                        <p>Anuncis fantasma, pagaments per avançat, fotos robades... 7 senyals d'alarma i com protegir-te.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1434082033009-b81d41d32e1c?w=600&h=400&fit=crop" alt="Mercat immobiliari Vallès" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Compra</span>
+                            <span class="blog-date">Febrer 2026</span>
+                        </div>
+                        <h3>És bon moment per comprar pis al Vallès Occidental? Anàlisi 2026</h3>
+                        <p>Preus, Euríbor, oferta disponible i previsions. Dades reals perquè decideixis amb cap, no amb por.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop" alt="Hipoteques 2026" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Hipoteques</span>
+                            <span class="blog-date">Febrer 2026</span>
+                        </div>
+                        <h3>Hipoteca fixa, variable o mixta el 2026: quina et convé segons la teva situació</h3>
+                        <p>L'Euríbor ha baixat però... és bon moment per a variable? T'expliquem sense embuts què li convé a cada perfil.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=400&fit=crop" alt="Drets llogater" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Lloguer</span>
+                            <span class="blog-date">Gener 2026</span>
+                        </div>
+                        <h3>Els teus drets com a llogater a Catalunya el 2026: el que la nova llei canvia</h3>
+                        <p>Zona tensionada, durada del contracte, pujades de preu... Els teus drets explicats en llenguatge normal.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&h=400&fit=crop" alt="Vendre pis Vallès" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Venda</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Vols vendre el teu pis al Vallès? 5 errors que et faran perdre milers d'euros</h3>
+                        <p>Preu inflat, fotos dolentes, visites sense filtrar... Errors que els propietaris repeteixen (i com evitar-los).</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop" alt="Viure a Castellar del Vallès" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Zona</span>
+                            <span class="blog-date">Gener 2026</span>
+                        </div>
+                        <h3>Viure a Castellar del Vallès: l'alternativa tranquil·la que no coneixies</h3>
+                        <p>Preus, transport, escoles, natura... Per què cada cop més famílies trien Castellar.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=600&h=400&fit=crop" alt="Preu metre quadrat Vallès Occidental" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Compra</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Preu del metre quadrat al Vallès Occidental el 2026: comparativa ciutat a ciutat</h3>
+                        <p>Terrassa ronda els 2.000-2.270 &euro;/m2, Sabadell 2.180-2.350 &euro;/m2 i Sant Cugat supera els 4.470 &euro;/m2. Et comparem les 7 ciutats principals.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&h=400&fit=crop" alt="ITP Catalunya 2026" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Impostos</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Nou ITP a Catalunya 2025-2026: quant pagues segons el preu del teu pis</h3>
+                        <p>El Decret Llei 5/2025 va canviar els trams: 10% fins a 600.000 &euro;, 11% fins a 900.000 &euro;, i tipus reduït del 5% per a menors de 35 anys. T'ho expliquem.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c?w=600&h=400&fit=crop" alt="Lloguer pis Sabadell" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Lloguer</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Lloguer a Sabadell i Terrassa: preus reals, barris i el que demanen els propietaris</h3>
+                        <p>Amb mitjanes d'11,5-12,6 &euro;/m2 i pujades del 5-7% anual, llogar al Vallès no és fàcil. Et contem quins barris ofereixen millor relació qualitat-preu.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560449752-3fd4bdbe99ce?w=600&h=400&fit=crop" alt="Documentació lloguer pis" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Lloguer</span>
+                            <span class="blog-date">Febrer 2026</span>
+                        </div>
+                        <h3>Documentació per llogar un pis a Catalunya: la llista completa per a llogaters i propietaris</h3>
+                        <p>DNI, nòmines, contracte de treball, cèdula d'habitabilitat, certificat energètic... Tot el que necessites com a llogater i com a propietari.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&h=400&fit=crop" alt="Zona tensionada Catalunya" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Legislació</span>
+                            <span class="blog-date">Febrer 2026</span>
+                        </div>
+                        <h3>Zones tensionades al Vallès Occidental: què significa per al teu lloguer el 2026</h3>
+                        <p>Terrassa, Sabadell, Rubí i Sant Cugat són zona tensionada fins al 2027. La renda no pot superar la del contracte anterior i hi ha límits per l'Índex de Referència.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Home staging vendre pis" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Venda</span>
+                            <span class="blog-date">Febrer 2026</span>
+                        </div>
+                        <h3>Home Staging: per què els habitatges preparats es venen un 73% més ràpid</h3>
+                        <p>El 72% dels habitatges amb home staging es venen en menys de 60 dies. Fotos professionals, decoració neutra i un 60% més de consultes online.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=600&h=400&fit=crop" alt="Euríbor hipoteca 2026" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Hipoteques</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Euríbor al març 2026 al 2,43%: com afecta la teva hipoteca i quines opcions tens</h3>
+                        <p>Després d'estabilitzar-se, l'Euríbor ha repuntat lleugerament. Les millors hipoteques fixes estan al 2,15% (Ibercaja) i les variables des d'Euríbor + 0,48%.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop" alt="Comprar pis Sant Cugat" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Zona</span>
+                            <span class="blog-date">Març 2026</span>
+                        </div>
+                        <h3>Comprar pis a Sant Cugat vs Terrassa vs Sabadell: on arriben més lluny els teus diners</h3>
+                        <p>A Sant Cugat pagues 4.470 &euro;/m2 de mitjana; a Terrassa, 2.100 &euro;/m2. Pel preu d'un pis de 70m2 a Sant Cugat, compres un de 150m2 a Castellar.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="Comprar o llogar Vallès" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Compra</span>
+                            <span class="blog-date">Gener 2026</span>
+                        </div>
+                        <h3>Comprar o llogar al Vallès Occidental el 2026: fem els números per tu</h3>
+                        <p>Amb hipoteques fixes al 2,15-2,70% i lloguers pujant un 5-7% anual, comprem un pis de 200.000 &euro; i comparem quota vs lloguer mes a mes.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&h=400&fit=crop" alt="Pisos obra nova Terrassa" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Compra</span>
+                            <span class="blog-date">Gener 2026</span>
+                        </div>
+                        <h3>Pis d'obra nova vs segona mà a Terrassa: impostos, qualitats i què et convé</h3>
+                        <p>Obra nova paga 10% IVA + 1,5% AJD; segona mà paga 10% ITP. A més d'impostos, comparem qualitats, eficiència energètica i terminis.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&h=400&fit=crop" alt="Fiança lloguer Catalunya INCASOL" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Lloguer</span>
+                            <span class="blog-date">Gener 2026</span>
+                        </div>
+                        <h3>Fiança i garanties de lloguer a Catalunya: quant et poden demanar legalment</h3>
+                        <p>La fiança és 1 mes (dipositada a l'INCASOL). A zones tensionades, les garanties addicionals es limiten a 2 mesos. Els grans tenidors no poden demanar més.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?w=600&h=400&fit=crop" alt="Viure a Rubí" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Zona</span>
+                            <span class="blog-date">Febrer 2026</span>
+                        </div>
+                        <h3>Viure a Rubí: preus, transport, escoles i per què cada cop atrau més famílies</h3>
+                        <p>Amb preus de compra entorn dels 2.100-2.200 &euro;/m2, FGC directe a Barcelona i bona oferta educativa, Rubí es consolida com a alternativa al Vallès.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop" alt="Valoració gratuïta pis" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Venda</span>
+                            <span class="blog-date">Gener 2026</span>
+                        </div>
+                        <h3>Com saber quant val el teu pis al Vallès: valoració real vs preu de portal</h3>
+                        <p>Els preus d'Idealista i Fotocasa són d'oferta, no de tancament. La diferència pot ser del 5-10%. T'expliquem com obtenir una valoració realista.</p>
+                        <a href="#" class="blog-link">Llegir &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="../Logo Mama.png" alt="Habitare Vallès" class="logo-img logo-img-footer">
+                    </a>
+                    <p>Immobiliària de confiança al Vallès Occidental. Venda, lloguer, gestió patrimonial, assessoria hipotecària i Home Staging.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Serveis</h4>
+                    <a href="index.html">Comprar pis</a>
+                    <a href="index.html">Vendre pis</a>
+                    <a href="index.html">Llogar pis</a>
+                    <a href="index.html">Gestió d'immobles</a>
+                    <a href="index.html">Assessoria hipotecària</a>
+                    <a href="home-staging.html">Home Staging</a>
+                    <a href="index.html">Valoració gratuïta</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Zones</h4>
+                    <a href="index.html">Terrassa</a>
+                    <a href="index.html">Sabadell</a>
+                    <a href="index.html">Castellar del Vallès</a>
+                    <a href="index.html">Rubí</a>
+                    <a href="index.html">Sant Cugat del Vallès</a>
+                    <a href="index.html">Cerdanyola del Vallès</a>
+                    <a href="index.html">Sentmenat</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Recursos</h4>
+                    <a href="blog.html">Blog</a>
+                    <a href="index.html#proceso">Procés de compra</a>
+                    <a href="#">Calculadora hipotecària</a>
+                    <a href="#">Avís legal</a>
+                    <a href="#">Política de privacitat</a>
+                    <a href="#">Política de cookies</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Habitare Vallès. Tots els drets reservats.</p>
+                <p>Agent de la Propietat Immobiliària Col·legiat &middot; API n. XXXXX</p>
+                <p><a href="../admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Tauler de control</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contactar per WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Tornar a dalt">&uarr;</button>
+
+    <script src="../script.js"></script>
+    <script src="../modals.js"></script>
+    <script>
+    document.addEventListener('click', (e) => {
+        const switcher = document.getElementById('langSwitcher');
+        if (switcher && !switcher.contains(e.target)) {
+            switcher.classList.remove('open');
+        }
+    });
+    </script>
+</body>
+</html>

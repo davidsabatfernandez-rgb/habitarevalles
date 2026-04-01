@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell your Property | Habitare Vallès - Real Estate Agency in Vallès Occidental</title>
+    <meta name="description" content="Sell your property at the best price in the shortest time. Compare our method with traditional agencies. Free valuation with no commitment.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        /* ---- VENDE PAGE SPECIFIC ---- */
+        .vp-hero{background:linear-gradient(135deg,var(--navy) 0%,#1a2a4a 100%);padding:100px 0 70px;text-align:center;position:relative;overflow:hidden}
+        .vp-hero::before{content:'';position:absolute;top:-50%;right:-20%;width:500px;height:500px;background:radial-gradient(circle,rgba(207,167,86,0.08) 0%,transparent 70%);border-radius:50%}
+        .vp-hero-badge{display:inline-block;background:rgba(207,167,86,0.15);color:var(--amber);font-size:.72rem;font-weight:700;padding:6px 20px;border-radius:50px;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:20px}
+        .vp-hero h1{font-family:'Playfair Display',serif;font-size:2.6rem;color:var(--white);margin:0 0 16px;line-height:1.2}
+        .vp-hero p{font-size:1.05rem;color:rgba(255,255,255,0.7);max-width:600px;margin:0 auto 32px;line-height:1.6}
+        .vp-hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+        .vp-hero .btn-outline{border-color:rgba(255,255,255,0.3);color:var(--white)}
+        .vp-hero .btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,0.1)}
+        .vp-problem{padding:70px 0;background:var(--white)}
+        .vp-problem-header{text-align:center;margin-bottom:48px}
+        .vp-problem-header h2{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);margin:0 0 12px}
+        .vp-problem-header p{color:var(--text-light);font-size:.95rem;max-width:560px;margin:0 auto}
+        .vp-problems-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:900px;margin:0 auto}
+        .vp-problem-card{background:var(--off-white);border-radius:var(--radius-md);padding:28px 24px;text-align:center;border:1px solid rgba(0,0,0,0.04)}
+        .vp-problem-icon{width:48px;height:48px;background:rgba(220,53,69,0.08);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:#dc3545}
+        .vp-problem-card h3{font-family:'Inter',sans-serif;font-size:.92rem;font-weight:700;color:var(--navy);margin:0 0 8px}
+        .vp-problem-card p{font-size:.82rem;color:var(--text-light);margin:0;line-height:1.5}
+        .vp-compare{padding:70px 0;background:var(--off-white)}
+        .vp-compare-header{text-align:center;margin-bottom:48px}
+        .vp-compare-header h2{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);margin:0 0 12px}
+        .vp-compare-header p{color:var(--text-light);font-size:.95rem;max-width:560px;margin:0 auto}
+        .vp-table{max-width:900px;margin:0 auto;border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-md)}
+        .vp-table-row{display:grid;grid-template-columns:2fr 1fr 1fr;background:var(--white);border-bottom:1px solid rgba(0,0,0,0.06);align-items:center}
+        .vp-table-row:last-child{border-bottom:none}
+        .vp-table-head{background:var(--navy);color:var(--white);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.5px}
+        .vp-table-head .vp-cell{padding:16px 20px}
+        .vp-table-head .vp-cell-us{color:var(--amber)}
+        .vp-cell{padding:14px 20px;font-size:.88rem;color:var(--text)}
+        .vp-cell-feature{font-weight:600;color:var(--navy)}
+        .vp-cell-others{color:var(--text-light);display:flex;align-items:center;gap:8px}
+        .vp-cell-us{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--navy)}
+        .vp-cell-others svg{color:#dc3545;min-width:16px}
+        .vp-cell-us svg{color:var(--green);min-width:16px}
+        .vp-table-row:nth-child(odd):not(.vp-table-head){background:rgba(0,0,0,0.01)}
+        .vp-process{padding:70px 0;background:var(--white)}
+        .vp-process-header{text-align:center;margin-bottom:48px}
+        .vp-process-header h2{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);margin:0 0 12px}
+        .vp-process-header p{color:var(--text-light);font-size:.95rem;max-width:560px;margin:0 auto}
+        .vp-timeline{max-width:700px;margin:0 auto;position:relative}
+        .vp-timeline::before{content:'';position:absolute;left:23px;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--amber),var(--navy))}
+        .vp-tl-step{display:flex;gap:24px;padding:0 0 36px;position:relative}
+        .vp-tl-step:last-child{padding-bottom:0}
+        .vp-tl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;background:var(--white);border:2px solid var(--amber);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--navy);z-index:1}
+        .vp-tl-step:last-child .vp-tl-dot{background:var(--navy);border-color:var(--navy);color:var(--white)}
+        .vp-tl-content h3{font-family:'Inter',sans-serif;font-size:1rem;font-weight:700;color:var(--navy);margin:0 0 4px}
+        .vp-tl-content p{font-size:.85rem;color:var(--text-light);margin:0 0 6px;line-height:1.5}
+        .vp-tl-time{font-size:.72rem;font-weight:700;color:var(--amber);text-transform:uppercase;letter-spacing:.5px}
+        .vp-tl-detail{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:4px 12px;background:var(--off-white);border-radius:20px;font-size:.75rem;color:var(--text-light)}
+        .vp-tl-detail svg{color:var(--amber);min-width:14px}
+        .vp-results{padding:70px 0;background:var(--off-white)}
+        .vp-results-header{text-align:center;margin-bottom:48px}
+        .vp-results-header h2{font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);margin:0 0 12px}
+        .vp-results-header p{color:var(--text-light);font-size:.95rem;max-width:560px;margin:0 auto}
+        .vp-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:800px;margin:0 auto 48px}
+        .vp-kpi{text-align:center;padding:24px 16px;background:var(--white);border-radius:var(--radius-md);box-shadow:var(--shadow-sm)}
+        .vp-kpi strong{display:block;font-family:'Playfair Display',serif;font-size:2rem;color:var(--navy);line-height:1}
+        .vp-kpi span{font-size:.8rem;color:var(--text-light);margin-top:6px;display:block}
+        .vp-testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:800px;margin:0 auto}
+        .vp-testimonial{background:var(--white);border-radius:var(--radius-md);padding:28px;box-shadow:var(--shadow-sm);border-left:3px solid var(--amber)}
+        .vp-testimonial p{font-size:.88rem;color:var(--text);line-height:1.6;margin:0 0 14px;font-style:italic}
+        .vp-testimonial-author{font-size:.8rem;color:var(--text-light)}
+        .vp-testimonial-author strong{color:var(--navy);font-style:normal}
+        .vp-guarantee{padding:60px 0;background:var(--white)}
+        .vp-guarantee-box{max-width:700px;margin:0 auto;background:linear-gradient(135deg,var(--navy),#1a2a4a);border-radius:var(--radius-lg);padding:48px 40px;text-align:center;color:var(--white);position:relative;overflow:hidden}
+        .vp-guarantee-box::before{content:'';position:absolute;top:-30%;right:-10%;width:300px;height:300px;background:radial-gradient(circle,rgba(207,167,86,0.1) 0%,transparent 70%);border-radius:50%}
+        .vp-guarantee-icon{width:60px;height:60px;background:rgba(207,167,86,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;color:var(--amber)}
+        .vp-guarantee-box h2{font-family:'Playfair Display',serif;font-size:1.6rem;margin:0 0 16px}
+        .vp-guarantee-list{list-style:none;padding:0;margin:0 auto 28px;max-width:420px;text-align:left}
+        .vp-guarantee-list li{display:flex;align-items:center;gap:10px;padding:8px 0;font-size:.9rem;color:rgba(255,255,255,0.85);border-bottom:1px solid rgba(255,255,255,0.08)}
+        .vp-guarantee-list li:last-child{border-bottom:none}
+        .vp-guarantee-list svg{color:var(--amber);min-width:18px}
+        .vp-cta{padding:70px 0;background:var(--off-white);text-align:center}
+        .vp-cta h2{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--navy);margin:0 0 12px}
+        .vp-cta p{color:var(--text-light);font-size:.95rem;max-width:480px;margin:0 auto 28px}
+        .vp-cta-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+        .vp-cta-note{font-size:.8rem;color:var(--text-light)}
+        @media(max-width:768px){
+            .vp-hero{padding:80px 0 50px}
+            .vp-hero h1{font-size:1.8rem}
+            .vp-problems-grid{grid-template-columns:1fr}
+            .vp-table-row{grid-template-columns:1.5fr 1fr 1fr}
+            .vp-cell{padding:10px 12px;font-size:.8rem}
+            .vp-kpis{grid-template-columns:repeat(2,1fr)}
+            .vp-testimonials{grid-template-columns:1fr}
+            .vp-guarantee-box{padding:36px 24px}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="tel:+3493XXXXXXX" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +34 93 XXX XX XX
+                </a>
+                <a href="mailto:info@habitarevalles.com" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    info@habitarevalles.com
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-hours">Mon - Fri: 9:00 - 19:00 | Sat: 10:00 - 14:00</span>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="../Logo Mama.png" alt="Habitare Vallès - Real Estate Services" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#propiedades" class="nav-link">Properties</a>
+                <a href="vende-tu-piso.html" class="nav-link active">Sell your Property</a>
+                <a href="index.html#proceso" class="nav-link">Your Journey</a>
+                <a href="index.html#servicios" class="nav-link">Services</a>
+                <a href="home-staging.html" class="nav-link">Home Staging</a>
+                <a href="index.html#contacto" class="nav-link">Contact</a>
+            </nav>
+            <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary header-cta">Free Consultation</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">EN <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="../vende-tu-piso.html" class="lang-option">Castellano</a>
+                    <a href="../ca/vende-tu-piso.html" class="lang-option">Català</a>
+                    <a href="vende-tu-piso.html" class="lang-option active">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="vp-hero">
+        <div class="container">
+            <span class="vp-hero-badge">For homeowners</span>
+            <h1>Your property deserves an agency that truly works for you</h1>
+            <p>Not all agencies work the same way. We show you exactly how we sell your property, step by step, and why our clients achieve better results.</p>
+            <div class="vp-hero-cta">
+                <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary btn-lg">Request free valuation</a>
+                <a href="#comparativa" class="btn btn-outline btn-lg">See comparison</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMMON PROBLEMS -->
+    <section class="vp-problem">
+        <div class="container">
+            <div class="vp-problem-header">
+                <h2>What many homeowners suffer through</h2>
+                <p>These are the most common problems when you trust the wrong agency.</p>
+            </div>
+            <div class="vp-problems-grid">
+                <div class="vp-problem-card">
+                    <div class="vp-problem-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+                    <h3>Inflated valuation to win the listing</h3>
+                    <p>They tell you your property is worth more than it really is. Months later, they ask you to lower the price. Time wasted.</p>
+                </div>
+                <div class="vp-problem-card">
+                    <div class="vp-problem-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+                    <h3>Mobile phone photos with no preparation</h3>
+                    <p>Your property competes with hundreds of listings. Poor photos mean nobody clicks on your ad.</p>
+                </div>
+                <div class="vp-problem-card">
+                    <div class="vp-problem-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/></svg></div>
+                    <h3>Unfiltered viewings from time-wasters</h3>
+                    <p>They open the door to anyone. You waste time, privacy, and the image of your property in the market is worn down.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAILED COMPARISON -->
+    <section class="vp-compare" id="comparativa">
+        <div class="container">
+            <div class="vp-compare-header">
+                <h2>It's not the same. See for yourself.</h2>
+                <p>Point by point, this is what changes when you work with Habitare Vallès.</p>
+            </div>
+            <div class="vp-table">
+                <div class="vp-table-row vp-table-head">
+                    <div class="vp-cell"></div>
+                    <div class="vp-cell">Other agencies</div>
+                    <div class="vp-cell vp-cell-us">Habitare Vallès</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Property valuation</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Inflated to win the listing</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Real, data-driven</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Photography</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Mobile phone photos</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Professional HDR</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Property preparation</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>None</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Home Staging included</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Sales strategy</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>List and wait</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Active marketing plan</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Viewing screening</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Anyone who calls</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Only verified buyers</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Negotiation</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Push to close fast</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>We defend your price</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Fees</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Fine print and surprises</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Clear from day 1</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Lock-in period</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>6-12 months mandatory</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>No lock-in</div>
+                </div>
+                <div class="vp-table-row">
+                    <div class="vp-cell vp-cell-feature">Legal management</div>
+                    <div class="vp-cell vp-cell-others"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>You're on your own</div>
+                    <div class="vp-cell vp-cell-us"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Full service through to notary</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP-BY-STEP PROCESS -->
+    <section class="vp-process">
+        <div class="container">
+            <div class="vp-process-header">
+                <h2>How we sell your property</h2>
+                <p>A clear, transparent process designed to maximise the value of your property.</p>
+            </div>
+            <div class="vp-timeline">
+                <div class="vp-tl-step"><div class="vp-tl-dot">1</div><div class="vp-tl-content"><h3>Free professional valuation</h3><p>We visit your property and analyse the real market in your area using recent transaction data, not inflated estimates. We give you an honest price.</p><span class="vp-tl-time">Day 1</span><div class="vp-tl-detail"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>No commitment, no cost</div></div></div>
+                <div class="vp-tl-step"><div class="vp-tl-dot">2</div><div class="vp-tl-content"><h3>Home Staging + HDR photography</h3><p>We prepare your property to captivate. We rearrange, decorate and carry out a professional wide-angle HDR photo session.</p><span class="vp-tl-time">Day 2-3</span><div class="vp-tl-detail"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Included in our services</div></div></div>
+                <div class="vp-tl-step"><div class="vp-tl-dot">3</div><div class="vp-tl-content"><h3>Personalised marketing plan</h3><p>We publish on Idealista, Fotocasa, Habitaclia and 15+ portals. Plus social media campaigns and distribution to our database of qualified buyers.</p><span class="vp-tl-time">Day 4-5</span></div></div>
+                <div class="vp-tl-step"><div class="vp-tl-dot">4</div><div class="vp-tl-content"><h3>Viewings with verified buyers only</h3><p>Every person who views your property has been pre-qualified: genuine interest, verified financial capacity and compatible profile.</p><span class="vp-tl-time">Week 1-3</span><div class="vp-tl-detail"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>We report back after every viewing</div></div></div>
+                <div class="vp-tl-step"><div class="vp-tl-dot">5</div><div class="vp-tl-content"><h3>Expert negotiation</h3><p>We defend your interests on every offer. Our goal is to achieve the best possible price with the best conditions for you.</p><span class="vp-tl-time">Week 3-5</span></div></div>
+                <div class="vp-tl-step"><div class="vp-tl-dot">6</div><div class="vp-tl-content"><h3>Complete legal management</h3><p>We handle everything: deposit contract, energy certificate, habitability certificate, notary coordination and property registration.</p><span class="vp-tl-time">Week 5-6</span><div class="vp-tl-detail"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>All documentation managed</div></div></div>
+                <div class="vp-tl-step"><div class="vp-tl-dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg></div><div class="vp-tl-content"><h3>Sold! Key handover</h3><p>Notary signing, guaranteed payment and key handover. Your property sold at the best price, with no surprises or hidden costs.</p><span class="vp-tl-time">~45 days on average</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="vp-results">
+        <div class="container">
+            <div class="vp-results-header">
+                <h2>Our numbers speak for themselves</h2>
+                <p>Real results from homeowners who trusted us.</p>
+            </div>
+            <div class="vp-kpis">
+                <div class="vp-kpi"><strong>45</strong><span>Average days to sell</span></div>
+                <div class="vp-kpi"><strong>98%</strong><span>Of valuation price achieved</span></div>
+                <div class="vp-kpi"><strong>0 &euro;</strong><span>If we don't sell, you don't pay</span></div>
+                <div class="vp-kpi"><strong>+120</strong><span>Families already trust us</span></div>
+            </div>
+            <div class="vp-testimonials">
+                <div class="vp-testimonial">
+                    <p>"We had been with another agency for 4 months with no results. With Habitare Vallès, sold in 18 days and above the price we'd been told."</p>
+                    <div class="vp-testimonial-author"><strong>Maria and Jordi</strong> &mdash; Castellar del Vallès</div>
+                </div>
+                <div class="vp-testimonial">
+                    <p>"The difference was the Home Staging and photos. From day one we had viewings from genuinely interested people, not time-wasters. Very professional."</p>
+                    <div class="vp-testimonial-author"><strong>Pere S.</strong> &mdash; Terrassa Centre</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GUARANTEE -->
+    <section class="vp-guarantee">
+        <div class="container">
+            <div class="vp-guarantee-box">
+                <div class="vp-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <h2>The Habitare Guarantee</h2>
+                <ul class="vp-guarantee-list">
+                    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>No lock-in. You can cancel anytime.</li>
+                    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>If we don't sell your property, you pay nothing. Zero euros.</li>
+                    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Clear and fixed fees from day one.</li>
+                    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Home Staging and professional photography included.</li>
+                    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Weekly activity and viewing reports.</li>
+                </ul>
+                <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary btn-lg">I want to sell my property</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="vp-cta" id="contacto-vende">
+        <div class="container">
+            <h2>Request your free valuation</h2>
+            <p>We respond within 24 hours. No commitment, no pressure, no cost.</p>
+            <div class="vp-cta-buttons">
+                <a href="tel:+3493XXXXXXX" class="btn btn-primary btn-lg"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:middle;margin-right:6px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call now</a>
+                <a href="https://wa.me/34600000000" class="btn btn-outline btn-lg" target="_blank" rel="noopener" style="border-color:var(--navy);color:var(--navy)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:6px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a>
+            </div>
+            <p class="vp-cta-note">Certified Real Estate Agent &middot; API No. XXXXX</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo"><img src="../Logo Mama.png" alt="Habitare Vallès" class="logo-img logo-img-footer"></a>
+                    <p>Trusted real estate agency in Vallès Occidental. Sales, rentals, property management, mortgage advisory and Home Staging.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="index.html#propiedades">Buy a property</a>
+                    <a href="vende-tu-piso.html">Sell a property</a>
+                    <a href="index.html#propiedades">Rent a property</a>
+                    <a href="home-staging.html">Home Staging</a>
+                    <a href="javascript:void(0)" onclick="openServiceModal('vender')">Free valuation</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Areas</h4>
+                    <a href="#">Terrassa</a><a href="#">Sabadell</a><a href="#">Castellar del Vallès</a><a href="#">Rubí</a><a href="#">Sant Cugat del Vallès</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Habitare Vallès. All rights reserved.</p>
+                <p>Certified Real Estate Agent &middot; API No. XXXXX</p>
+                <p><a href="../admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Control panel</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contact via WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <script>
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    menuToggle.addEventListener('click', () => nav.classList.toggle('open'));
+    nav.querySelectorAll('.nav-link').forEach(link => { link.addEventListener('click', () => nav.classList.remove('open')); });
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => { backToTop.classList.toggle('visible', window.scrollY > 500); });
+    backToTop.addEventListener('click', () => { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    document.querySelectorAll('a[href^="#"]').forEach(a => { a.addEventListener('click', (e) => { const target = document.querySelector(a.getAttribute('href')); if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); });
+    </script>
+    <script src="../modals.js"></script>
+    <script>
+    document.addEventListener('click', (e) => {
+        const switcher = document.getElementById('langSwitcher');
+        if (switcher && !switcher.contains(e.target)) {
+            switcher.classList.remove('open');
+        }
+    });
+    </script>
+</body>
+</html>

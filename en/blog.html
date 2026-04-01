@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Habitare Vallès - Real Estate Guides and Resources</title>
+    <meta name="description" content="Articles and guides about buying, selling and renting properties in Vallès Occidental. Clear information without jargon.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="tel:+3493XXXXXXX" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +34 93 XXX XX XX
+                </a>
+                <a href="mailto:info@habitarevalles.com" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    info@habitarevalles.com
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-hours">Mon - Fri: 9:00 - 19:00 | Sat: 10:00 - 14:00</span>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="../Logo Mama.png" alt="Habitare Vallès - Real Estate Services" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#propiedades" class="nav-link">Properties</a>
+                <a href="index.html#vende" class="nav-link">Sell your Property</a>
+                <a href="index.html#proceso" class="nav-link">Your Journey</a>
+                <a href="servicios.html" class="nav-link">Services</a>
+                <a href="home-staging.html" class="nav-link">Home Staging</a>
+                <a href="index.html#contacto" class="nav-link">Contact</a>
+            </nav>
+            <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary header-cta">Free Consultation</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">EN <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="../blog.html" class="lang-option">Castellano</a>
+                    <a href="../ca/blog.html" class="lang-option">Català</a>
+                    <a href="blog.html" class="lang-option active">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Blog Content -->
+    <section class="section blog" id="blog" style="padding-top: 80px;">
+        <div class="container">
+            <div class="section-header">
+                <h2>Answers to what really matters to you</h2>
+                <p>Articles written by industry professionals, without unnecessary jargon. Clear information to help you make the best decisions.</p>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card blog-card-featured">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=500&fit=crop" alt="Buying a property in Terrassa" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Buying</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>How much does it really cost to buy a property in Terrassa in 2026: all the hidden expenses</h3>
+                        <p>Transfer tax, notary, legal fees, registry... The hidden costs of buying a property in Catalonia can exceed 12% of the price. We break it down euro by euro.</p>
+                        <a href="#" class="blog-link">Read full article &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="Rental scams" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Rental</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>How to spot rental scams on Idealista and Fotocasa</h3>
+                        <p>Ghost listings, upfront payments, stolen photos... 7 warning signs and how to protect yourself.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1434082033009-b81d41d32e1c?w=600&h=400&fit=crop" alt="Vallès real estate market" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Buying</span>
+                            <span class="blog-date">February 2026</span>
+                        </div>
+                        <h3>Is it a good time to buy a property in Vallès Occidental? 2026 Analysis</h3>
+                        <p>Prices, Euribor, available supply and forecasts. Real data so you can decide with your head, not with fear.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop" alt="Mortgages 2026" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Mortgages</span>
+                            <span class="blog-date">February 2026</span>
+                        </div>
+                        <h3>Fixed, variable or mixed-rate mortgage in 2026: which suits your situation</h3>
+                        <p>The Euribor has dropped but... is it a good time for variable? We explain without beating around the bush what suits each profile.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=400&fit=crop" alt="Tenant rights" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Rental</span>
+                            <span class="blog-date">January 2026</span>
+                        </div>
+                        <h3>Your rights as a tenant in Catalonia in 2026: what the new law changes</h3>
+                        <p>Stressed housing areas, contract duration, price increases... Your rights explained in plain language.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&h=400&fit=crop" alt="Selling a property in Vallès" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Sales</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>Want to sell your property in Vallès? 5 mistakes that will cost you thousands</h3>
+                        <p>Inflated prices, bad photos, unfiltered viewings... Mistakes that owners keep repeating (and how to avoid them).</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop" alt="Living in Castellar del Vallès" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Area</span>
+                            <span class="blog-date">January 2026</span>
+                        </div>
+                        <h3>Living in Castellar del Vallès: the peaceful alternative you didn't know about</h3>
+                        <p>Prices, transport, schools, nature... Why more and more families are choosing Castellar.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?w=600&h=400&fit=crop" alt="Price per square metre Vallès Occidental" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Buying</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>Price per square metre in Vallès Occidental in 2026: city by city comparison</h3>
+                        <p>Terrassa is around 2,000-2,270 &euro;/m2, Sabadell 2,180-2,350 &euro;/m2 and Sant Cugat exceeds 4,470 &euro;/m2. We compare the 7 main cities.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=600&h=400&fit=crop" alt="ITP Catalonia 2026" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Taxes</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>New ITP in Catalonia 2025-2026: how much you pay based on your property price</h3>
+                        <p>Decree Law 5/2025 changed the brackets: 10% up to 600,000 &euro;, 11% up to 900,000 &euro;, and a reduced 5% rate for under 35s. We explain it all.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c?w=600&h=400&fit=crop" alt="Renting in Sabadell" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Rental</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>Renting in Sabadell and Terrassa: real prices, neighbourhoods and what landlords expect</h3>
+                        <p>With averages of 11.5-12.6 &euro;/m2 and annual increases of 5-7%, renting in Vallès isn't easy. We tell you which neighbourhoods offer the best value for money.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560449752-3fd4bdbe99ce?w=600&h=400&fit=crop" alt="Rental documentation" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Rental</span>
+                            <span class="blog-date">February 2026</span>
+                        </div>
+                        <h3>Documentation for renting a property in Catalonia: the complete checklist for tenants and landlords</h3>
+                        <p>ID, payslips, employment contract, habitability certificate, energy certificate... Everything you need as a tenant and as a landlord.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&h=400&fit=crop" alt="Stressed housing area Catalonia" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Legislation</span>
+                            <span class="blog-date">February 2026</span>
+                        </div>
+                        <h3>Stressed housing areas in Vallès Occidental: what it means for your rental in 2026</h3>
+                        <p>Terrassa, Sabadell, Rubí and Sant Cugat are stressed areas until 2027. Rent cannot exceed the previous contract and there are caps set by the Reference Index.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" alt="Home staging to sell a property" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Sales</span>
+                            <span class="blog-date">February 2026</span>
+                        </div>
+                        <h3>Home Staging: why staged properties sell 73% faster</h3>
+                        <p>72% of staged properties sell in under 60 days. Professional photos, neutral decor and 60% more online enquiries.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?w=600&h=400&fit=crop" alt="Euribor mortgage 2026" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Mortgages</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>Euribor in March 2026 at 2.43%: how it affects your mortgage and what options you have</h3>
+                        <p>After stabilising, the Euribor has ticked slightly upwards. The best fixed mortgages are at 2.15% (Ibercaja) and variable from Euribor + 0.48%.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop" alt="Buying a property in Sant Cugat" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Area</span>
+                            <span class="blog-date">March 2026</span>
+                        </div>
+                        <h3>Buying in Sant Cugat vs Terrassa vs Sabadell: where does your money go further</h3>
+                        <p>In Sant Cugat you pay 4,470 &euro;/m2 on average; in Terrassa, 2,100 &euro;/m2. For the price of a 70m2 flat in Sant Cugat, you can buy a 150m2 one in Castellar.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&h=400&fit=crop" alt="Buy or rent in Vallès" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Buying</span>
+                            <span class="blog-date">January 2026</span>
+                        </div>
+                        <h3>Buying or renting in Vallès Occidental in 2026: we do the maths for you</h3>
+                        <p>With fixed mortgages at 2.15-2.70% and rents rising 5-7% annually, we take a 200,000 &euro; property and compare monthly payments vs rent.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&h=400&fit=crop" alt="New build properties Terrassa" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Buying</span>
+                            <span class="blog-date">January 2026</span>
+                        </div>
+                        <h3>New build vs resale in Terrassa: taxes, quality and what suits you best</h3>
+                        <p>New builds pay 10% VAT + 1.5% AJD; resale pays 10% ITP. Beyond taxes, we compare build quality, energy efficiency and timelines.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=600&h=400&fit=crop" alt="Rental deposit Catalonia INCASOL" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Rental</span>
+                            <span class="blog-date">January 2026</span>
+                        </div>
+                        <h3>Deposit and rental guarantees in Catalonia: how much can they legally ask for</h3>
+                        <p>The deposit is 1 month (held with INCASOL). In stressed areas, additional guarantees are limited to 2 months. Large landlords cannot ask for more.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1577412647305-991150c7d163?w=600&h=400&fit=crop" alt="Living in Rubí" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Area</span>
+                            <span class="blog-date">February 2026</span>
+                        </div>
+                        <h3>Living in Rubí: prices, transport, schools and why it attracts more families every year</h3>
+                        <p>With purchase prices around 2,100-2,200 &euro;/m2, direct FGC train to Barcelona and good schools, Rubí is consolidating as an alternative in Vallès.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&h=400&fit=crop" alt="Free property valuation" style="width:100%;height:100%;object-fit:cover;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Sales</span>
+                            <span class="blog-date">January 2026</span>
+                        </div>
+                        <h3>How to know what your property in Vallès is worth: real valuation vs portal price</h3>
+                        <p>Prices on Idealista and Fotocasa are listing prices, not closing prices. The difference can be 5-10%. We explain how to get a realistic valuation.</p>
+                        <a href="#" class="blog-link">Read &rarr;</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="../Logo Mama.png" alt="Habitare Vallès" class="logo-img logo-img-footer">
+                    </a>
+                    <p>Trusted real estate agency in Vallès Occidental. Sales, rentals, property management, mortgage advisory and Home Staging.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="index.html">Buy a property</a>
+                    <a href="index.html">Sell a property</a>
+                    <a href="index.html">Rent a property</a>
+                    <a href="index.html">Property management</a>
+                    <a href="index.html">Mortgage advisory</a>
+                    <a href="home-staging.html">Home Staging</a>
+                    <a href="index.html">Free valuation</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Areas</h4>
+                    <a href="index.html">Terrassa</a>
+                    <a href="index.html">Sabadell</a>
+                    <a href="index.html">Castellar del Vallès</a>
+                    <a href="index.html">Rubí</a>
+                    <a href="index.html">Sant Cugat del Vallès</a>
+                    <a href="index.html">Cerdanyola del Vallès</a>
+                    <a href="index.html">Sentmenat</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="blog.html">Blog</a>
+                    <a href="index.html#proceso">Buying process</a>
+                    <a href="#">Mortgage calculator</a>
+                    <a href="#">Legal notice</a>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">Cookie policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Habitare Vallès. All rights reserved.</p>
+                <p>Certified Real Estate Agent &middot; API No. XXXXX</p>
+                <p><a href="../admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Control panel</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contact via WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <script src="../script.js"></script>
+    <script src="../modals.js"></script>
+    <script>
+    document.addEventListener('click', (e) => {
+        const switcher = document.getElementById('langSwitcher');
+        if (switcher && !switcher.contains(e.target)) {
+            switcher.classList.remove('open');
+        }
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Videos
+*.mp4
+
+# PDFs
+*.pdf
+
+# Screenshots
+Captura de pantalla*
+
+# Server (backend local)
+server/
+
+# macOS
+.DS_Store

@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serveis | Habitare Vallès - Immobiliària al Vallès Occidental</title>
+    <meta name="description" content="Serveis immobiliaris complets a Terrassa, Sabadell i Castellar del Vallès: compravenda, lloguer, gestió integral, assessoria hipotecària i legal. Agents API col·legiats amb 20+ anys d'experiència.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="tel:+3493XXXXXXX" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +34 93 XXX XX XX
+                </a>
+                <a href="mailto:info@habitarevalles.com" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    info@habitarevalles.com
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-hours">Dll - Div: 9:00 - 19:00 | Dis: 10:00 - 14:00</span>
+                <a href="../servicios.html" style="color:rgba(255,255,255,0.7);font-size:.75rem;text-decoration:none;margin-right:8px;">ES</a>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="../Logo Mama.png" alt="Habitare Vallès - Serveis Immobiliaris" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Inici</a>
+                <a href="index.html#propiedades" class="nav-link">Propietats</a>
+                <a href="index.html#vende" class="nav-link">Ven el teu Pis</a>
+                <a href="index.html#proceso" class="nav-link">El teu Camí</a>
+                <a href="servicios.html" class="nav-link active">Serveis</a>
+                <a href="home-staging.html" class="nav-link">Home Staging</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="index.html#contacto" class="nav-link">Contacte</a>
+            </nav>
+            <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary header-cta">Consulta Gratuïta</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">CA <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="../servicios.html" class="lang-option">Castellano</a>
+                    <a href="servicios.html" class="lang-option active">Català</a>
+                    <a href="../en/servicios.html" class="lang-option">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Obrir menú"><span></span><span></span><span></span></button>
+        </div>
+    </header>
+
+    <!-- HERO SERVEIS -->
+    <section class="svc-hero">
+        <div class="svc-hero-bg">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&h=600&fit=crop" alt="Interior de pis modern" style="width:100%;height:100%;object-fit:cover;">
+            <div class="svc-hero-overlay"></div>
+        </div>
+        <div class="container svc-hero-content">
+            <span class="section-badge" style="background:rgba(200,146,62,0.2);color:var(--amber-light);">Els Nostres Serveis</span>
+            <h1>Tot el que necessites per comprar, vendre o llogar</h1>
+            <p>Agents col·legiats API amb més de 20 anys d'experiència al Vallès Occidental. Un equip, tots els serveis.</p>
+            <div class="svc-hero-links">
+                <a href="#compraventa" class="svc-hero-chip">Compravenda</a>
+                <a href="#alquiler" class="svc-hero-chip">Lloguer</a>
+                <a href="#gestion" class="svc-hero-chip">Gestió Integral</a>
+                <a href="#hipotecaria" class="svc-hero-chip">Assessoria Hipotecària</a>
+                <a href="#legal" class="svc-hero-chip">Assessoria Legal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Service Nav -->
+    <nav class="svc-floating-nav" id="svcFloatingNav">
+        <a href="#compraventa" class="svc-float-chip" data-section="compraventa"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg><span>Compravenda</span></a>
+        <a href="#alquiler" class="svc-float-chip" data-section="alquiler"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span>Lloguer</span></a>
+        <a href="#gestion" class="svc-float-chip" data-section="gestion"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Gestió Integral</span></a>
+        <a href="#hipotecaria" class="svc-float-chip" data-section="hipotecaria"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg><span>Assessoria Hipotecària</span></a>
+        <a href="#legal" class="svc-float-chip" data-section="legal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg><span>Assessoria Legal</span></a>
+    </nav>
+
+    <!-- TRUST BAR -->
+    <section class="svc-trust-bar">
+        <div class="container">
+            <div class="svc-trust-items">
+                <div class="svc-trust-item"><strong>20+</strong><span>Anys d'experiència</span></div>
+                <div class="svc-trust-item"><strong>+500</strong><span>Famílies que han confiat en nosaltres</span></div>
+                <div class="svc-trust-item"><strong>98%</strong><span>Clients satisfets</span></div>
+                <div class="svc-trust-item"><strong>API</strong><span>Agents col·legiats</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPRAVENDA -->
+    <section class="section svc-detail" id="compraventa">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg></div>
+                    <h2>Compravenda d'immobles</h2>
+                    <p class="svc-detail-intro">T'acompanyem en tot el procés de compra o venda del teu pis. Des de la valoració inicial fins a la signatura a notaria, amb total transparència i sense sorpreses.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Valoració real basada en dades de mercat</strong><p>Analitzem transaccions reals tancades a la teva zona, no estimacions inflades. Et diem el preu real, no el que vols sentir.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Fotografia professional HDR + tour virtual 360</strong><p>Imatges d'alta qualitat, plànols del pis i tour virtual. El 92% dels compradors es decideixen per les fotos.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Publicació a Idealista, Fotocasa i Habitaclia</strong><p>Màxima visibilitat als portals principals, xarxes socials i la nostra base de compradors qualificats.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Gestió completa fins a notaria</strong><p>Negociació, contractes d'arres, coordinació amb bancs, gestoria i notaria. Tu només signes.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary">Vull vendre el meu pis</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=700&fit=crop" alt="Lliurament de claus d'un pis"></div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini"><strong>45 dies</strong><span>Temps mitjà de venda</span></div>
+                        <div class="svc-stat-mini"><strong>98%</strong><span>Del preu de valoració</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div><p>"Vam vendre el nostre pis a Terrassa en només 38 dies i per sobre del preu que esperàvem. La fotografia professional i el filtratge de visites van marcar la diferència."</p><strong>Carlos i Marta R. — Terrassa</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LLOGUER -->
+    <section class="section svc-detail svc-detail-alt" id="alquiler">
+        <div class="container">
+            <div class="svc-detail-grid svc-detail-reverse">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+                    <h2>Lloguer d'habitatges</h2>
+                    <p class="svc-detail-intro">Trobem llogaters solvents i gestionem tot el procés. El nostre objectiu: que cobris la renda cada mes sense preocupacions.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Selecció rigorosa de llogaters</strong><p>Verifiquem solvència econòmica, nòmines, vida laboral i referències. Només et presentem candidats que compleixen tots els filtres.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Contractes adaptats a la normativa catalana</strong><p>Redactem contractes actualitzats amb la Llei d'Habitatge i la regulació de zones tensionades vigent a Catalunya.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Fiances, INCASOL i dipòsits inclosos</strong><p>Ens encarreguem del dipòsit de fiances a l'INCASOL, la burocràcia de l'alta de subministraments i tota la gestió administrativa.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Assegurança d'impagament disponible</strong><p>Protegeix la teva renda amb assegurança d'impagament des del primer dia. Si el llogater no paga, l'assegurança cobreix fins a 12 mesos de renda.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('alquilar')" class="btn btn-primary">Vull llogar el meu pis</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&h=700&fit=crop" alt="Saló de pis en lloguer"></div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini"><strong>5 dies</strong><span>Per trobar llogater</span></div>
+                        <div class="svc-stat-mini"><strong>0%</strong><span>Impagaments en 3 anys</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div><p>"Tenia por de llogar el meu pis per experiències passades. En 5 dies em van trobar un llogater amb nòmina fixa, contracte protegit i assegurança d'impagament. Porto 2 anys cobrant sense problema."</p><strong>Joan M. — Propietari a Sabadell</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GESTIÓ INTEGRAL -->
+    <section class="section svc-detail" id="gestion">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                    <h2>Gestió integral d'immobles</h2>
+                    <p class="svc-detail-intro">Tens un pis llogat i no vols preocupar-te de res? Ens encarreguem de tot: cobraments, incidències, assegurances i manteniment. Tu només reps la renda.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Cobrament de rendes puntual</strong><p>Gestionem els cobraments mensuals i et transferim la renda en data. Si hi ha un retard, nosaltres ho gestionem.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Incidències i manteniment 24h</strong><p>Avaries, urgències i reparacions resoltes amb la nostra xarxa de professionals de confiança. Sense que hagis d'intervenir.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Assegurances incloses en la gestió</strong><p>Assegurança de la llar, responsabilitat civil i opció d'assegurança d'impagament. Tot gestionat i renovat automàticament.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Informe mensual detallat</strong><p>Cada mes reps un informe clar amb ingressos, despeses, incidències i estat de l'immoble. Transparència total.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('gestion')" class="btn btn-primary">Vull que gestionin el meu pis</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=700&fit=crop" alt="Gestió professional d'immobles"></div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini"><strong>+50</strong><span>Immobles en gestió</span></div>
+                        <div class="svc-stat-mini"><strong>24h</strong><span>Resposta a incidències</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div><p>"Tinc 3 pisos en lloguer i abans era un caos. Des que Habitare els gestiona, només rebo la transferència i l'informe cada mes. Zero trucades, zero problemes."</p><strong>Pere S. — Propietari a Castellar del Vallès</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ASSESSORIA HIPOTECÀRIA -->
+    <section class="section svc-detail svc-detail-alt" id="hipotecaria">
+        <div class="container">
+            <div class="svc-detail-grid svc-detail-reverse">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+                    <h2>Assessoria hipotecària</h2>
+                    <p class="svc-detail-intro">No signis la primera hipoteca que t'ofereixin. Comparem ofertes de múltiples entitats i negociem les millors condicions per tu. Gratis si compres amb nosaltres.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Comparativa de múltiples entitats</strong><p>Treballem amb bancs, cooperatives i brokers. Et presentem les 3 millors ofertes reals per al teu perfil.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Negociació directa amb el banc</strong><p>Coneixem els directors d'oficina de la zona. Negociem diferencials, vinculacions i condicions que tu sol no aconseguiries.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Estudi de viabilitat previ</strong><p>Abans de buscar pis, et diem exactament quant pots pagar. Sense il·lusions falses ni sorpreses d'última hora.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Acompanyament fins a la signatura</strong><p>Revisem la FEIN, les clàusules i t'acompanyem a la signatura a notaria. Ens assegurem que entenguis tot el que signes.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('hipotecaria')" class="btn btn-primary">Demanar estudi hipotecari</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=700&fit=crop" alt="Assessoria hipotecària professional"></div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini"><strong>-200&#8364;</strong><span>Estalvi mitjà en quota mensual</span></div>
+                        <div class="svc-stat-mini"><strong>95%</strong><span>Hipoteques aprovades</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div><p>"L'assessoria hipotecària em va estalviar 200 euros al mes de quota respecte al que m'oferia el meu banc. En 30 anys això són més de 70.000 euros. Increïble."</p><strong>Anna L. — Compradora primer habitatge, Terrassa</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ASSESSORIA LEGAL -->
+    <section class="section svc-detail" id="legal">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+                    <h2>Assessoria legal immobiliària</h2>
+                    <p class="svc-detail-intro">Tota la documentació i tràmits legals que necessites per operar amb total seguretat jurídica. Sense lletra petita, sense sorpreses.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Redacció i revisió de contractes</strong><p>Contractes de compravenda, lloguer, arres i opcions de compra. Revisats línia a línia per protegir els teus interessos.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Cèdula d'habitabilitat i certificat energètic</strong><p>Gestionem els dos documents obligatoris per vendre o llogar a Catalunya. Sense ells, no pots operar.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Nota simple i verificació de càrregues</strong><p>Comprovem l'estat jurídic de l'immoble: hipoteques, embargaments, servituds i càrregues registrals abans que signis res.</p></div></div>
+                        <div class="svc-feature"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>Coordinació amb notaria i registre</strong><p>Preparem tota la documentació, coordinem la cita i t'acompanyem en la signatura. Sense estrès.</p></div></div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('legal')" class="btn btn-primary">Consultar assessoria legal</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image"><img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=700&fit=crop" alt="Documentació legal immobiliària"></div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini"><strong>20+ anys</strong><span>D'experiència legal</span></div>
+                        <div class="svc-stat-mini"><strong>0</strong><span>Problemes amb els nostres contractes</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GARANTIES -->
+    <section class="section svc-guarantees">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Per què escollir-nos</span>
+                <h2>Garanties que altres immobiliàries no et donen</h2>
+            </div>
+            <div class="svc-guarantees-grid">
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></div>
+                    <h3>Agents API col·legiats</h3>
+                    <p>Agents de la Propietat Immobiliària registrats amb assegurança de responsabilitat civil. Tot en regla, sempre.</p>
+                </div>
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="9" y1="15" x2="15" y2="15"/></svg></div>
+                    <h3>Honoraris clars des del dia 1</h3>
+                    <p>Et diem exactament el que cobrem abans de començar. Sense comissions ocultes, sense clàusules en lletra petita.</p>
+                </div>
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+                    <h3>T'aconsellem amb honestedat</h3>
+                    <p>Si un pis té problemes, t'ho diem. Si el preu no és just, t'ho diem. El teu interès està per sobre de la nostra comissió.</p>
+                </div>
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg></div>
+                    <h3>Sense permanència ni exclusivitat forçada</h3>
+                    <p>Si no estàs content, pots marxar. Treballem per guanyar-nos la teva confiança cada dia, no per lligar-te amb un contracte.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="svc-cta-final">
+        <div class="container" style="text-align:center;">
+            <h2>No saps per on començar?</h2>
+            <p>Explica'ns la teva situació i t'orientem sense compromís. Primera consulta gratuïta.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary btn-lg">Consulta gratuïta</a>
+                <a href="tel:+3493XXXXXXX" class="btn btn-lg" style="background:transparent;border:2px solid var(--white);color:var(--white);">Trucar ara</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo"><img src="../Logo Mama.png" alt="Habitare Vallès" class="logo-img logo-img-footer"></a>
+                    <p>Immobiliària de confiança al Vallès Occidental. Venda, lloguer, gestió patrimonial, assessoria hipotecària i Home Staging.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg></a>
+                        <a href="#" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Serveis</h4>
+                    <a href="#compraventa">Compravenda</a>
+                    <a href="#alquiler">Lloguer</a>
+                    <a href="#gestion">Gestió integral</a>
+                    <a href="#hipotecaria">Assessoria hipotecària</a>
+                    <a href="#legal">Assessoria legal</a>
+                    <a href="home-staging.html">Home Staging</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Zones</h4>
+                    <a href="index.html">Terrassa</a>
+                    <a href="index.html">Sabadell</a>
+                    <a href="index.html">Castellar del Vallès</a>
+                    <a href="index.html">Rubí</a>
+                    <a href="index.html">Sant Cugat del Vallès</a>
+                    <a href="index.html">Cerdanyola del Vallès</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Recursos</h4>
+                    <a href="blog.html">Blog</a>
+                    <a href="index.html#proceso">Procés de compra</a>
+                    <a href="#">Avís legal</a>
+                    <a href="#">Política de privacitat</a>
+                    <a href="#">Política de cookies</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Habitare Vallès. Tots els drets reservats.</p>
+                <p>Agent de la Propietat Immobiliària Col·legiat &middot; API n. XXXXX</p>
+                <p><a href="../admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Tauler de control</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contactar per WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Tornar a dalt">&uarr;</button>
+
+    <script src="../script.js"></script>
+    <script src="../modals.js"></script>
+    <script>
+    document.addEventListener('click', (e) => {
+        const switcher = document.getElementById('langSwitcher');
+        if (switcher && !switcher.contains(e.target)) {
+            switcher.classList.remove('open');
+        }
+    });
+    </script>
+</body>
+</html>

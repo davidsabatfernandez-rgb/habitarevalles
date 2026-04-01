@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Habitare Vallès - Inmobiliaria en el Vallès Occidental</title>
+    <meta name="description" content="Servicios inmobiliarios completos en Terrassa, Sabadell y Castellar del Vallès: compraventa, alquiler, gestión integral, asesoría hipotecaria y legal. Agentes API colegiados con 20+ años de experiencia.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-left">
+                <a href="tel:+3493XXXXXXX" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    +34 93 XXX XX XX
+                </a>
+                <a href="mailto:info@habitarevalles.com" class="top-link">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    info@habitarevalles.com
+                </a>
+            </div>
+            <div class="top-bar-right">
+                <span class="top-bar-hours">Lun - Vie: 9:00 - 19:00 | Sab: 10:00 - 14:00</span>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <img src="Logo Mama.png" alt="Habitare Vallès - Servicios Inmobiliarios" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="index.html#propiedades" class="nav-link">Propiedades</a>
+                <a href="index.html#vende" class="nav-link">Vende tu Piso</a>
+                <a href="index.html#proceso" class="nav-link">Tu Camino</a>
+                <a href="servicios.html" class="nav-link active">Servicios</a>
+                <a href="home-staging.html" class="nav-link">Home Staging</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="index.html#contacto" class="nav-link">Contacto</a>
+            </nav>
+            <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary header-cta">Consulta Gratuita</a>
+            <div class="lang-switcher" id="langSwitcher">
+                <button class="lang-current" onclick="this.parentElement.classList.toggle('open')">ES <svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="lang-dropdown">
+                    <a href="servicios.html" class="lang-option active">Castellano</a>
+                    <a href="ca/servicios.html" class="lang-option">Català</a>
+                    <a href="en/servicios.html" class="lang-option">English</a>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HERO SERVICIOS
+         ============================================ -->
+    <section class="svc-hero">
+        <div class="svc-hero-bg">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&h=600&fit=crop" alt="Interior de piso moderno" style="width:100%;height:100%;object-fit:cover;">
+            <div class="svc-hero-overlay"></div>
+        </div>
+        <div class="container svc-hero-content">
+            <span class="section-badge" style="background:rgba(200,146,62,0.2);color:var(--amber-light);">Nuestros Servicios</span>
+            <h1>Todo lo que necesitas para comprar, vender o alquilar</h1>
+            <p>Agentes colegiados API con más de 20 años de experiencia en el Vallès Occidental. Un equipo, todos los servicios.</p>
+            <div class="svc-hero-links">
+                <a href="#compraventa" class="svc-hero-chip">Compraventa</a>
+                <a href="#alquiler" class="svc-hero-chip">Alquiler</a>
+                <a href="#gestion" class="svc-hero-chip">Gestión Integral</a>
+                <a href="#hipotecaria" class="svc-hero-chip">Asesoría Hipotecaria</a>
+                <a href="#legal" class="svc-hero-chip">Asesoría Legal</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Service Nav (sidebar) -->
+    <nav class="svc-floating-nav" id="svcFloatingNav">
+        <a href="#compraventa" class="svc-float-chip" data-section="compraventa">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+            <span>Compraventa</span>
+        </a>
+        <a href="#alquiler" class="svc-float-chip" data-section="alquiler">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            <span>Alquiler</span>
+        </a>
+        <a href="#gestion" class="svc-float-chip" data-section="gestion">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Gestión Integral</span>
+        </a>
+        <a href="#hipotecaria" class="svc-float-chip" data-section="hipotecaria">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            <span>Asesoría Hipotecaria</span>
+        </a>
+        <a href="#legal" class="svc-float-chip" data-section="legal">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg>
+            <span>Asesoría Legal</span>
+        </a>
+    </nav>
+
+    <!-- ============================================
+         TRUST BAR
+         ============================================ -->
+    <section class="svc-trust-bar">
+        <div class="container">
+            <div class="svc-trust-items">
+                <div class="svc-trust-item">
+                    <strong>20+</strong>
+                    <span>Años de experiencia</span>
+                </div>
+                <div class="svc-trust-item">
+                    <strong>+500</strong>
+                    <span>Familias que han confiado en nosotros</span>
+                </div>
+                <div class="svc-trust-item">
+                    <strong>98%</strong>
+                    <span>Clientes satisfechos</span>
+                </div>
+                <div class="svc-trust-item">
+                    <strong>API</strong>
+                    <span>Agentes colegiados</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         COMPRAVENTA
+         ============================================ -->
+    <section class="section svc-detail" id="compraventa">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    </div>
+                    <h2>Compraventa de inmuebles</h2>
+                    <p class="svc-detail-intro">Te acompañamos en todo el proceso de compra o venta de tu piso. Desde la valoración inicial hasta la firma en notaría, con total transparencia y sin sorpresas.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Valoración real basada en datos de mercado</strong>
+                                <p>Analizamos transacciones reales cerradas en tu zona, no estimaciones infladas. Te decimos el precio real, no el que quieres oír.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Fotografía profesional HDR + tour virtual 360</strong>
+                                <p>Imágenes de alta calidad, planos del piso y tour virtual. El 92% de los compradores se deciden por las fotos.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Publicación en Idealista, Fotocasa y Habitaclia</strong>
+                                <p>Máxima visibilidad en los portales principales, redes sociales y nuestra base de compradores cualificados.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Gestión completa hasta notaría</strong>
+                                <p>Negociación, contratos de arras, coordinación con bancos, gestoría y notaría. Tú solo firmas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary">Quiero vender mi piso</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=700&fit=crop" alt="Entrega de llaves de un piso">
+                    </div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini">
+                            <strong>45 días</strong>
+                            <span>Tiempo medio de venta</span>
+                        </div>
+                        <div class="svc-stat-mini">
+                            <strong>98%</strong>
+                            <span>Del precio de valoración</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div>
+                    <p>"Vendimos nuestro piso en Terrassa en solo 38 días y por encima del precio que esperabamos. La fotografía profesional y el filtrado de visitas marcaron la diferencia."</p>
+                    <strong>Carlos y Marta R. — Terrassa</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ALQUILER
+         ============================================ -->
+    <section class="section svc-detail svc-detail-alt" id="alquiler">
+        <div class="container">
+            <div class="svc-detail-grid svc-detail-reverse">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <h2>Alquiler de viviendas</h2>
+                    <p class="svc-detail-intro">Encontramos inquilinos solventes y gestionamos todo el proceso. Nuestro objetivo: que cobres la renta cada mes sin preocupaciones.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Selección rigurosa de inquilinos</strong>
+                                <p>Verificamos solvencia económica, nóminas, vida laboral y referencias. Solo te presentamos candidatos que cumplen todos los filtros.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Contratos adaptados a la normativa catalana</strong>
+                                <p>Redactamos contratos actualizados con la Ley de Vivienda y la regulación de zonas tensionadas vigente en Cataluña.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Fianzas, INCASOL y depósitos incluidos</strong>
+                                <p>Nos encargamos del depósito de fianzas en INCASOL, la burocracia del alta de suministros y toda la gestión administrativa.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Seguro de impago disponible</strong>
+                                <p>Protege tu renta con seguro de impago desde el primer día. Si el inquilino no paga, el seguro cubre hasta 12 meses de renta.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('alquilar')" class="btn btn-primary">Quiero alquilar mi piso</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=600&h=700&fit=crop" alt="Salón de piso en alquiler">
+                    </div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini">
+                            <strong>5 días</strong>
+                            <span>Para encontrar inquilino</span>
+                        </div>
+                        <div class="svc-stat-mini">
+                            <strong>0%</strong>
+                            <span>Impagos en 3 años</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div>
+                    <p>"Tenía miedo de alquilar mi piso por experiencias pasadas. En 5 días me encontraron un inquilino con nómina fija, contrato protegido y seguro de impago. Llevo 2 años cobrando sin problema."</p>
+                    <strong>Joan M. — Propietario en Sabadell</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         GESTION INTEGRAL
+         ============================================ -->
+    <section class="section svc-detail" id="gestion">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h2>Gestión integral de inmuebles</h2>
+                    <p class="svc-detail-intro">¿Tienes un piso alquilado y no quieres preocuparte de nada? Nos encargamos de todo: cobros, incidencias, seguros y mantenimiento. Tú solo recibes la renta.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Cobro de rentas puntual</strong>
+                                <p>Gestionamos los cobros mensuales y te transferimos la renta en fecha. Si hay un retraso, nosotros lo gestionamos.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Incidencias y mantenimiento 24h</strong>
+                                <p>Averias, urgencias y reparaciones resueltas con nuestra red de profesionales de confianza. Sin que tengas que intervenir.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Seguros incluidos en la gestión</strong>
+                                <p>Seguro de hogar, responsabilidad civil y opción de seguro de impago. Todo gestionado y renovado automáticamente.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Informe mensual detallado</strong>
+                                <p>Cada mes recibes un informe claro con ingresos, gastos, incidencias y estado del inmueble. Transparencia total.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('gestion')" class="btn btn-primary">Quiero que gestionen mi piso</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=700&fit=crop" alt="Gestión profesional de inmuebles">
+                    </div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini">
+                            <strong>+50</strong>
+                            <span>Inmuebles en gestión</span>
+                        </div>
+                        <div class="svc-stat-mini">
+                            <strong>24h</strong>
+                            <span>Respuesta a incidencias</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div>
+                    <p>"Tengo 3 pisos en alquiler y antes era un caos. Desde que Habitare los gestiona, solo recibo la transferencia y el informe cada mes. Cero llamadas, cero problemas."</p>
+                    <strong>Pere S. — Propietario en Castellar del Vallès</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ASESORIA HIPOTECARIA
+         ============================================ -->
+    <section class="section svc-detail svc-detail-alt" id="hipotecaria">
+        <div class="container">
+            <div class="svc-detail-grid svc-detail-reverse">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                    </div>
+                    <h2>Asesoría hipotecaria</h2>
+                    <p class="svc-detail-intro">No firmes la primera hipoteca que te ofrezcan. Comparamos ofertas de múltiples entidades y negociamos las mejores condiciones por ti. Gratis si compras con nosotros.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Comparativa de múltiples entidades</strong>
+                                <p>Trabajamos con bancos, cooperativas y brokers. Te presentamos las 3 mejores ofertas reales para tu perfil.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Negociación directa con el banco</strong>
+                                <p>Conocemos a los directores de oficina de la zona. Negociamos diferenciales, vinculaciones y condiciones que tú solo no conseguirías.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Estudio de viabilidad previo</strong>
+                                <p>Antes de buscar piso, te decimos exactamente cuánto puedes pagar. Sin ilusiones falsas ni sorpresas de última hora.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Acompañamiento hasta la firma</strong>
+                                <p>Revisamos la FEIN, las clausulas y te acompañamos a la firma en notaría. Nos aseguramos de que entiendas todo lo que firmas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('hipotecaria')" class="btn btn-primary">Pedir estudio hipotecario</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image">
+                        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=700&fit=crop" alt="Asesoría hipotecaria profesional">
+                    </div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini">
+                            <strong>-200&#8364;</strong>
+                            <span>Ahorro medio en cuota mensual</span>
+                        </div>
+                        <div class="svc-stat-mini">
+                            <strong>95%</strong>
+                            <span>Hipotecas aprobadas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="svc-testimonial-inline">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" style="color:var(--amber);flex-shrink:0;"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></svg>
+                <div>
+                    <p>"La asesoría hipotecaria me ahorró 200 euros al mes de cuota respecto a lo que me ofrecía mi banco. En 30 años eso son más de 70.000 euros. Increíble."</p>
+                    <strong>Anna L. — Compradora primera vivienda, Terrassa</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ASESORIA LEGAL
+         ============================================ -->
+    <section class="section svc-detail" id="legal">
+        <div class="container">
+            <div class="svc-detail-grid">
+                <div class="svc-detail-content">
+                    <div class="svc-detail-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </div>
+                    <h2>Asesoría legal inmobiliaria</h2>
+                    <p class="svc-detail-intro">Toda la documentación y trámites legales que necesitas para operar con total seguridad jurídica. Sin letra pequeña, sin sorpresas.</p>
+                    <div class="svc-detail-features">
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Redacción y revisión de contratos</strong>
+                                <p>Contratos de compraventa, alquiler, arras y opciones de compra. Revisados línea a línea para proteger tus intereses.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Cédula de habitabilidad y certificado energético</strong>
+                                <p>Gestionamos los dos documentos obligatorios para vender o alquilar en Cataluña. Sin ellos, no puedes operar.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Nota simple y verificación de cargas</strong>
+                                <p>Comprobamos el estado jurídico del inmueble: hipotecas, embargos, servidumbres y cargas registrales antes de que firmes nada.</p>
+                            </div>
+                        </div>
+                        <div class="svc-feature">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <div>
+                                <strong>Coordinación con notaría y registro</strong>
+                                <p>Preparamos toda la documentación, coordinamos la cita y te acompañamos en la firma. Sin estrés.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="javascript:void(0)" onclick="openServiceModal('legal')" class="btn btn-primary">Consultar asesoría legal</a>
+                </div>
+                <div class="svc-detail-visual">
+                    <div class="svc-detail-image">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=700&fit=crop" alt="Documentación legal inmobiliaria">
+                    </div>
+                    <div class="svc-detail-stats-row">
+                        <div class="svc-stat-mini">
+                            <strong>20+ años</strong>
+                            <span>De experiencia legal</span>
+                        </div>
+                        <div class="svc-stat-mini">
+                            <strong>0</strong>
+                            <span>Problemas con nuestros contratos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         GARANTIAS / TRUST
+         ============================================ -->
+    <section class="section svc-guarantees">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Por qué elegirnos</span>
+                <h2>Garantías que otras inmobiliarias no te dan</h2>
+            </div>
+            <div class="svc-guarantees-grid">
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                    </div>
+                    <h3>Agentes API colegiados</h3>
+                    <p>Agentes de la Propiedad Inmobiliaria registrados con seguro de responsabilidad civil. Todo en regla, siempre.</p>
+                </div>
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+                    </div>
+                    <h3>Honorarios claros desde el día 1</h3>
+                    <p>Te decimos exactamente lo que cobramos antes de empezar. Sin comisiones ocultas, sin clausulas en letra pequeña.</p>
+                </div>
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                    </div>
+                    <h3>Te aconsejamos con honestidad</h3>
+                    <p>Si un piso tiene problemas, te lo decimos. Si el precio no es justo, te lo decimos. Tu interés está por encima de nuestra comisión.</p>
+                </div>
+                <div class="svc-guarantee-card">
+                    <div class="svc-guarantee-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
+                    </div>
+                    <h3>Sin permanencia ni exclusividad forzada</h3>
+                    <p>Si no estás contento, puedes irte. Trabajamos para ganarnos tu confianza cada día, no para atarte con un contrato.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA FINAL
+         ============================================ -->
+    <section class="svc-cta-final">
+        <div class="container" style="text-align:center;">
+            <h2>¿No sabes por dónde empezar?</h2>
+            <p>Cuéntanos tu situación y te orientamos sin compromiso. Primera consulta gratuita.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <a href="javascript:void(0)" onclick="openServiceModal('vender')" class="btn btn-primary btn-lg">Consulta gratuita</a>
+                <a href="tel:+3493XXXXXXX" class="btn btn-lg" style="background:transparent;border:2px solid var(--white);color:var(--white);">Llamar ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <img src="Logo Mama.png" alt="Habitare Vallès" class="logo-img logo-img-footer">
+                    </a>
+                    <p>Inmobiliaria de confianza en el Vallès Occidental. Venta, alquiler, gestión patrimonial, asesoría hipotecaria y Home Staging.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <a href="#compraventa">Compraventa</a>
+                    <a href="#alquiler">Alquiler</a>
+                    <a href="#gestion">Gestión integral</a>
+                    <a href="#hipotecaria">Asesoría hipotecaria</a>
+                    <a href="#legal">Asesoría legal</a>
+                    <a href="home-staging.html">Home Staging</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Zonas</h4>
+                    <a href="index.html">Terrassa</a>
+                    <a href="index.html">Sabadell</a>
+                    <a href="index.html">Castellar del Vallès</a>
+                    <a href="index.html">Rubí</a>
+                    <a href="index.html">Sant Cugat del Vallès</a>
+                    <a href="index.html">Cerdanyola del Vallès</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Recursos</h4>
+                    <a href="blog.html">Blog</a>
+                    <a href="index.html#proceso">Proceso de compra</a>
+                    <a href="#">Aviso legal</a>
+                    <a href="#">Política de privacidad</a>
+                    <a href="#">Política de cookies</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Habitare Vallès. Todos los derechos reservados.</p>
+                <p>Agente de la Propiedad Inmobiliaria Colegiado &middot; API n. XXXXX</p>
+                <p><a href="admin/login.html" style="color:rgba(255,255,255,0.3);text-decoration:none;font-size:.7rem;">Panel de control</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/34600000000" class="whatsapp-float" aria-label="Contactar por WhatsApp" target="_blank" rel="noopener">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">&uarr;</button>
+
+    <script src="script.js"></script>
+    <script src="modals.js"></script>
+</body>
+</html>
