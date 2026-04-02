@@ -58,7 +58,7 @@ a{text-decoration:none;color:inherit;transition:var(--transition)}
 .header.scrolled{box-shadow:var(--shadow-md)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:72px}
 .logo{display:flex;align-items:center}
-.logo-img{height:60px;width:auto;max-width:160px;object-fit:contain}
+.logo-img{height:90px;width:auto;max-width:220px;object-fit:contain}
 .logo-img-footer{height:60px;filter:brightness(0) invert(1)}
 .nav{display:flex;gap:4px}
 .nav-link{padding:8px 12px;font-size:.85rem;font-weight:500;color:var(--gray-600);border-radius:var(--radius-sm);transition:var(--transition)}
